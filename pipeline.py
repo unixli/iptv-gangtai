@@ -6,7 +6,9 @@
 import concurrent.futures as cf
 import json
 import re
+import shutil
 import ssl
+import subprocess
 import time
 import urllib.parse
 import urllib.request
@@ -143,6 +145,8 @@ def parse_m3u(text):
 
 MIN_BYTES = 128 * 1024      # 深度检测最低下载量
 MIN_SPEED = 30 * 1024       # 最低持续速度 30KB/s (约240kbps, 低于此无法正常观看)
+FFMPEG = shutil.which("ffmpeg")
+MIN_FRAMES = 20             # 6 秒内至少解码出 20 帧真实视频才算可播
 
 
 def playlist_segments(text, base_url):
@@ -231,6 +235,26 @@ def check(url, ua):
     return True, f"OK({total//1024}KB/{dt:.1f}s, 直播推进)"
 
 
+def ffmpeg_verify(url, ua):
+    """真实解码 6 秒, 要求解出 >=MIN_FRAMES 帧视频 (淘汰加密/损坏/无视频流)"""
+    cmd = [FFMPEG, "-hide_banner", "-loglevel", "error", "-stats",
+           "-user_agent", ua, "-timeout", "8000000",
+           "-analyzeduration", "5000000", "-probesize", "5000000",
+           "-i", url, "-t", "6", "-map", "0:v:0", "-f", "null", "-"]
+    try:
+        p = subprocess.run(cmd, capture_output=True, timeout=35)
+    except subprocess.TimeoutExpired:
+        return False, "解码超时"
+    err = p.stderr.decode("utf-8", "ignore")
+    if "matches no streams" in err:
+        return False, "无视频流"
+    frames = re.findall(r"frame=\s*(\d+)", err)
+    n = int(frames[-1]) if frames else 0
+    if n >= MIN_FRAMES:
+        return True, f"OK(解码{n}帧)"
+    return False, f"解码失败(帧数{n})"
+
+
 def main():
     t0 = time.time()
     channels = OrderedDict()
@@ -267,6 +291,10 @@ def main():
     def work(item):
         norm, u = item
         ok, reason = check(u["url"], u["ua"])
+        if ok and FFMPEG:
+            ok2, reason2 = ffmpeg_verify(u["url"], u["ua"])
+            reason = reason2 if not ok2 else f"{reason} + {reason2}"
+            ok = ok2
         return norm, u["url"], ok, reason
 
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as ex:
