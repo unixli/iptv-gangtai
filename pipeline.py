@@ -24,12 +24,12 @@ WORKERS = 50
 TIMEOUT = 6
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 
-HK_TW_KEYWORDS = [
-    # 港
+HK_KEYWORDS = [
     "翡翠", "明珠", "无线", "TVB", "凤凰", "港台", "RTHK", "ViuTV", "Viu",
     "香港卫视", "耀才", "星空卫视", "美亚", "天映", "NOW", "有线", "开电视",
     "HOY", "香港国际财经", "环球电视",
-    # 台
+]
+TW_KEYWORDS = [
     "民视", "中视", "台视", "华视", "公视", "TVBS", "纬来", "三立", "东森",
     "中天", "年代", "非凡", "寰宇", "壹电视", "龙华", "靖天", "靖洋", "爱尔达",
     "ELTA", "博斯", "智林", "大爱", "人间卫视", "好消息", "原住民", "客家",
@@ -40,6 +40,7 @@ HK_TW_KEYWORDS = [
     "镜电视", "华艺中文", "华人戏剧", "采昌", "影迷数位", "CATCHPLAY",
     "CatchPlay",
 ]
+HK_TW_KEYWORDS = HK_KEYWORDS + TW_KEYWORDS
 # 这些名字含上面关键词但不是港台频道, 排除
 EXCLUDE_KEYWORDS = ["韩国电影", "广东", "大湾区", "南方", "珠江", "广州", "深圳", "内蒙",
                     "特种兵", "火凤凰",
@@ -105,6 +106,14 @@ def is_hk_tw(name, group):
     if any(k.lower() in name.lower() for k in HK_TW_KEYWORDS):
         return True
     return "港台" in group or "港澳台" in group or "埋堆堆" in group
+
+
+def region_of(name, group):
+    if any(k.lower() in name.lower() for k in HK_KEYWORDS):
+        return "HK"
+    if any(k.lower() in name.lower() for k in TW_KEYWORDS):
+        return "TW"
+    return "HK" if "港" in group else "TW"
 
 
 def parse_m3u(text):
@@ -240,7 +249,8 @@ def main():
                 continue
             picked += 1
             ch = channels.setdefault(e["norm"], {"name": e["name"], "logo": e["logo"],
-                                                 "urls": [], "maiduidui": False})
+                                                 "urls": [], "maiduidui": False,
+                                                 "region": region_of(e["name"], e["group"])})
             if "埋堆堆" in e["group"]:
                 ch["maiduidui"] = True
             if e["url"] not in [u["url"] for u in ch["urls"]]:
@@ -275,7 +285,7 @@ def main():
             if ok and kept < MAX_PER_CHANNEL:
                 disp = re.sub(r"[\(（\[【][^)）\]】]*[\)）\]】]", "", ch["name"]).strip()
                 logo = f' tvg-logo="{ch["logo"]}"' if ch["logo"] else ""
-                grp = "埋堆堆频道" if ch["maiduidui"] else "港台频道"
+                grp = "埋堆堆频道" if ch["maiduidui"] else ("香港频道" if ch["region"] == "HK" else "台湾频道")
                 out.append(f'#EXTINF:-1 tvg-name="{disp}"{logo} group-title="{grp}",{disp}')
                 out.append(urllib.parse.quote(u["url"], safe=":/?&=%#[]@!$'()*+,;~"))
                 kept += 1
