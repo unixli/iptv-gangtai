@@ -1,15 +1,15 @@
 {
  "summary": {
-  "updated_utc": "2026-12-22T03:04:41Z",
-  "elapsed_s": 75,
+  "updated_utc": "2026-12-23T01:59:27Z",
+  "elapsed_s": 65,
   "upstreams": {
    "https://guovin.github.io/iptv-api/result.m3u": {
     "total": 836,
     "hk_tw": 68
    },
    "https://raw.githubusercontent.com/CCSH/IPTV/main/live.m3u": {
-    "total": 5221,
-    "hk_tw": 585
+    "total": 5210,
+    "hk_tw": 566
    },
    "https://iptv-org.github.io/iptv/countries/hk.m3u": {
     "total": 18,
@@ -25,8 +25,8 @@
    }
   },
   "candidate_channels": 196,
-  "alive_channels": 109,
-  "alive_urls": 188
+  "alive_channels": 101,
+  "alive_urls": 164
  },
  "details": [
   {
@@ -39,19 +39,19 @@
    "channel": "香港卫视",
    "url": "http://player.cntv.cn/standard/live_HLSDRM20180606.swf?ChannelID=xianggangweishi&P2PChannelID=pd://cctv_p2p_hdxianggangweishi",
    "ok": false,
-   "reason": "流提前断开(0.0s)"
+   "reason": "流提前断开(0.3s)"
   },
   {
    "channel": "香港卫视",
    "url": "https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8",
-   "ok": true,
-   "reason": "OK(572KB/0.4s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 15103619->15103619)"
   },
   {
    "channel": "香港卫视",
    "url": "https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8",
    "ok": true,
-   "reason": "OK(496KB/4.5s, 直播推进)"
+   "reason": "OK(496KB/4.9s, 直播推进)"
   },
   {
    "channel": "香港卫视",
@@ -80,32 +80,32 @@
   {
    "channel": "翡翠台",
    "url": "http://r.jdshipin.com/qClQf",
-   "ok": true,
-   "reason": "OK(4608KB/0.9s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 378530->378530)"
   },
   {
    "channel": "翡翠台",
    "url": "http://r.jdshipin.com/qrfbg",
    "ok": false,
-   "reason": "直播停滞(seq 901->901)"
+   "reason": "直播停滞(seq 1672->1672)"
   },
   {
    "channel": "翡翠台",
    "url": "http://r.jdshipin.com/62WM7",
    "ok": false,
-   "reason": "直播停滞(seq 92->92)"
+   "reason": "直播停滞(seq 962->962)"
   },
   {
    "channel": "翡翠台",
    "url": "http://r.jdshipin.com/n90gt",
-   "ok": true,
-   "reason": "OK(4608KB/1.1s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 28->28)"
   },
   {
    "channel": "翡翠台",
    "url": "http://r.jdshipin.com/GeWKr",
-   "ok": true,
-   "reason": "OK(4608KB/0.8s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 378530->378530)"
   },
   {
    "channel": "翡翠台",
@@ -128,20 +128,20 @@
   {
    "channel": "翡翠台",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4",
-   "ok": true,
-   "reason": "OK(4608KB/1.3s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 28->28)"
   },
   {
    "channel": "明珠台",
    "url": "http://r.jdshipin.com/ZQ4kN",
    "ok": true,
-   "reason": "OK(4608KB/0.7s, 直播推进)"
+   "reason": "OK(4608KB/0.5s, 直播推进)"
   },
   {
    "channel": "明珠台",
    "url": "http://r.jdshipin.com/jUx8K",
    "ok": false,
-   "reason": "直播停滞(seq 40->40)"
+   "reason": "直播停滞(seq 196->196)"
   },
   {
    "channel": "明珠台",
@@ -153,7 +153,7 @@
    "channel": "明珠台",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=mzt2",
    "ok": false,
-   "reason": "直播停滞(seq 40->40)"
+   "reason": "直播停滞(seq 196->196)"
   },
   {
    "channel": "明珠台",
@@ -177,25 +177,25 @@
    "channel": "凤凰中文",
    "url": "http://31.43.191.125:8080/restream/restream/34629",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "流提前断开(4.8s)"
   },
   {
    "channel": "凤凰中文",
    "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv",
    "ok": true,
-   "reason": "OK(直连流 1408KB/8.8s)"
+   "reason": "OK(直连流 1344KB/8.7s)"
   },
   {
    "channel": "凤凰中文",
    "url": "http://r.jdshipin.com/cCCzW",
    "ok": false,
-   "reason": "直播停滞(seq 3565221->3565221)"
+   "reason": "直播停滞(seq 3573471->3573471)"
   },
   {
    "channel": "凤凰中文",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzw",
    "ok": false,
-   "reason": "直播停滞(seq 3565221->3565221)"
+   "reason": "直播停滞(seq 3573471->3573471)"
   },
   {
    "channel": "凤凰中文",
@@ -207,13 +207,13 @@
    "channel": "凤凰中文",
    "url": "http://cdn5.163189.xyz/163189/fhzw",
    "ok": false,
-   "reason": "直播停滞(seq 3565221->3565221)"
+   "reason": "直播停滞(seq 3573471->3573471)"
   },
   {
    "channel": "凤凰中文",
    "url": "https://cdn.qd.je/163189.php?id=fhzw",
    "ok": false,
-   "reason": "直播停滞(seq 3565221->3565221)"
+   "reason": "直播停滞(seq 3573471->3573471)"
   },
   {
    "channel": "凤凰中文",
@@ -225,7 +225,7 @@
    "channel": "凤凰中文",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzw",
    "ok": false,
-   "reason": "直播停滞(seq 3565221->3565221)"
+   "reason": "直播停滞(seq 3573471->3573471)"
   },
   {
    "channel": "凤凰中文",
@@ -249,25 +249,25 @@
    "channel": "凤凰中文",
    "url": "https://cdn6.cc.cd/163189/fhzw",
    "ok": false,
-   "reason": "直播停滞(seq 3565221->3565221)"
+   "reason": "直播停滞(seq 3573471->3573471)"
   },
   {
    "channel": "凤凰中文",
    "url": "https://cdn.qd.je/163189/fhzw",
    "ok": false,
-   "reason": "直播停滞(seq 3565221->3565221)"
+   "reason": "直播停滞(seq 3573471->3573471)"
   },
   {
    "channel": "凤凰中文",
    "url": "http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ok": true,
-   "reason": "OK(4608KB/7.0s, 直播推进)"
+   "ok": false,
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "凤凰中文",
    "url": "http://221.7.175.154:8445/tsfile/live/1020_1.m3u8",
-   "ok": true,
-   "reason": "OK(4608KB/9.8s, 直播推进)"
+   "ok": false,
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "凤凰中文",
@@ -285,25 +285,25 @@
    "channel": "凤凰中文",
    "url": "http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8",
    "ok": true,
-   "reason": "OK(162KB/0.5s, 直播推进)"
+   "reason": "OK(165KB/0.8s, 直播推进)"
   },
   {
    "channel": "凤凰中文",
    "url": "http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
    "ok": true,
-   "reason": "OK(3776KB/16.0s, 直播推进)"
+   "reason": "OK(4608KB/12.7s, 直播推进)"
   },
   {
    "channel": "凤凰中文",
    "url": "http://120.237.39.10:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1",
    "ok": true,
-   "reason": "OK(2752KB/26.4s, 直播推进)"
+   "reason": "OK(2368KB/26.9s, 直播推进)"
   },
   {
    "channel": "凤凰中文",
    "url": "http://101.35.240.114:88/phenix.php?id=fhzw",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "拉流中断"
   },
   {
    "channel": "凤凰中文",
@@ -315,13 +315,13 @@
    "channel": "凤凰资讯",
    "url": "http://r.jdshipin.com/0Rp07",
    "ok": false,
-   "reason": "直播停滞(seq 4828655->4828655)"
+   "reason": "直播停滞(seq 4836905->4836905)"
   },
   {
    "channel": "凤凰资讯",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzx",
    "ok": false,
-   "reason": "直播停滞(seq 4828655->4828655)"
+   "reason": "直播停滞(seq 4836905->4836905)"
   },
   {
    "channel": "凤凰资讯",
@@ -333,19 +333,19 @@
    "channel": "凤凰资讯",
    "url": "http://cdn5.163189.xyz/163189/fhzx",
    "ok": false,
-   "reason": "直播停滞(seq 4828655->4828655)"
+   "reason": "直播停滞(seq 4836905->4836905)"
   },
   {
    "channel": "凤凰资讯",
    "url": "https://cdn6.cc.cd/163189/fhzx",
    "ok": false,
-   "reason": "直播停滞(seq 4828655->4828655)"
+   "reason": "直播停滞(seq 4836905->4836905)"
   },
   {
    "channel": "凤凰资讯",
    "url": "https://cdn.qd.je/163189.php?id=fhzx",
    "ok": false,
-   "reason": "直播停滞(seq 4828655->4828655)"
+   "reason": "直播停滞(seq 4836905->4836905)"
   },
   {
    "channel": "凤凰资讯",
@@ -357,25 +357,25 @@
    "channel": "凤凰资讯",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzx",
    "ok": false,
-   "reason": "直播停滞(seq 4828655->4828655)"
+   "reason": "直播停滞(seq 4836905->4836905)"
   },
   {
    "channel": "凤凰资讯",
    "url": "https://cdn.qd.je/163189/fhzx",
    "ok": false,
-   "reason": "直播停滞(seq 4828655->4828655)"
+   "reason": "直播停滞(seq 4836905->4836905)"
   },
   {
    "channel": "凤凰资讯",
    "url": "http://31.43.191.125:8080/restream/restream/34641",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "流提前断开(5.6s)"
   },
   {
    "channel": "凤凰资讯",
    "url": "http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8",
    "ok": true,
-   "reason": "OK(164KB/1.3s, 直播推进)"
+   "reason": "OK(164KB/2.2s, 直播推进)"
   },
   {
    "channel": "凤凰资讯",
@@ -410,26 +410,26 @@
   {
    "channel": "凤凰资讯",
    "url": "http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ok": true,
-   "reason": "OK(4608KB/9.3s, 直播推进)"
+   "ok": false,
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "凤凰资讯",
    "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
    "ok": true,
-   "reason": "OK(直连流 1408KB/8.2s)"
+   "reason": "OK(直连流 1152KB/8.5s)"
   },
   {
    "channel": "凤凰资讯",
    "url": "http://120.237.39.10:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&down=1",
    "ok": true,
-   "reason": "OK(1664KB/26.7s, 直播推进)"
+   "reason": "OK(1600KB/26.9s, 直播推进)"
   },
   {
    "channel": "凤凰资讯",
    "url": "http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv",
    "ok": true,
-   "reason": "OK(2048KB/26.7s, 直播推进)"
+   "reason": "OK(1920KB/25.9s, 直播推进)"
   },
   {
    "channel": "凤凰资讯",
@@ -477,7 +477,7 @@
    "channel": "凤凰香港",
    "url": "https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8",
    "ok": true,
-   "reason": "OK(1904KB/2.9s, 直播推进)"
+   "reason": "OK(1904KB/3.5s, 直播推进)"
   },
   {
    "channel": "凤凰香港",
@@ -525,37 +525,37 @@
    "channel": "凤凰香港",
    "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv",
    "ok": true,
-   "reason": "OK(直连流 1152KB/8.4s)"
+   "reason": "OK(直连流 1344KB/8.5s)"
   },
   {
    "channel": "凤凰香港",
    "url": "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8",
    "ok": true,
-   "reason": "OK(2517KB/7.2s, 直播推进)"
+   "reason": "OK(2674KB/1.2s, 直播推进)"
   },
   {
    "channel": "凤凰香港",
    "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8",
    "ok": true,
-   "reason": "OK(1453KB/3.6s, 直播推进)"
+   "reason": "OK(1516KB/3.7s, 直播推进)"
   },
   {
    "channel": "凤凰香港",
    "url": "http://62.210.89.250:24696/?id=131e893616fa0599",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "凤凰香港",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.7s)"
+   "reason": "OK(直连流 8192KB/3.6s)"
   },
   {
    "channel": "凤凰香港",
    "url": "http://ktpremium.world:2095/live/80996723/20332/492400.ts",
    "ok": false,
-   "reason": "流提前断开(1.9s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "凤凰香港",
@@ -567,13 +567,13 @@
    "channel": "凤凰香港",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=2",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "凤凰香港",
    "url": "http://bobohome.ignorelist.com:20247/fengshows?id=3",
    "ok": false,
-   "reason": "拉流中断"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "凤凰香港",
@@ -591,13 +591,13 @@
    "channel": "凤凰卫视",
    "url": "http://r.jdshipin.com/cCCzW",
    "ok": false,
-   "reason": "直播停滞(seq 3565221->3565221)"
+   "reason": "直播停滞(seq 3573471->3573471)"
   },
   {
    "channel": "凤凰卫视",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzw",
    "ok": false,
-   "reason": "直播停滞(seq 3565221->3565221)"
+   "reason": "直播停滞(seq 3573471->3573471)"
   },
   {
    "channel": "凤凰卫视",
@@ -627,79 +627,79 @@
    "channel": "TVBS亚洲",
    "url": "http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/7.2s, 直播推进)"
+   "reason": "OK(4608KB/6.0s, 直播推进)"
   },
   {
    "channel": "TVBS亚洲",
    "url": "http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/9.5s, 直播推进)"
+   "reason": "OK(4608KB/9.6s, 直播推进)"
   },
   {
    "channel": "TVBS亚洲",
    "url": "http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/2.6s, 直播推进)"
+   "reason": "OK(4608KB/5.6s, 直播推进)"
   },
   {
    "channel": "TVBS亚洲",
    "url": "http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8",
    "ok": true,
-   "reason": "OK(3134KB/6.0s, 直播推进)"
+   "reason": "OK(2596KB/5.7s, 直播推进)"
   },
   {
    "channel": "TVBS亚洲",
    "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/5.0s, 直播推进)"
+   "reason": "OK(4608KB/5.2s, 直播推进)"
   },
   {
    "channel": "TVBS亚洲",
    "url": "http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8",
    "ok": true,
-   "reason": "OK(3134KB/6.8s, 直播推进)"
+   "reason": "OK(2596KB/2.3s, 直播推进)"
   },
   {
    "channel": "TVBS亚洲",
    "url": "http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?",
    "ok": true,
-   "reason": "OK(3134KB/5.1s, 直播推进)"
+   "reason": "OK(2596KB/3.1s, 直播推进)"
   },
   {
    "channel": "TVBS亚洲",
    "url": "http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8?",
    "ok": true,
-   "reason": "OK(4608KB/8.7s, 直播推进)"
+   "reason": "OK(4608KB/4.1s, 直播推进)"
   },
   {
    "channel": "TVBS亚洲",
    "url": "http://ktpremium.world:2095/live/80996723/20332/25986.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/1.1s)"
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "TVBS亚洲",
    "url": "http://50.7.38.210:8072/Tvbasia/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946",
    "ok": true,
-   "reason": "OK(4608KB/7.4s, 直播推进)"
+   "reason": "OK(4095KB/6.2s, 直播推进)"
   },
   {
    "channel": "纬来体育",
    "url": "https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8",
    "ok": true,
-   "reason": "OK(1904KB/3.2s, 直播推进)"
+   "reason": "OK(1904KB/3.7s, 直播推进)"
   },
   {
    "channel": "纬来体育",
    "url": "https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8",
-   "ok": false,
-   "reason": "连接失败: TimeoutError"
+   "ok": true,
+   "reason": "OK(1904KB/3.8s, 直播推进)"
   },
   {
    "channel": "纬来体育",
    "url": "https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8",
    "ok": true,
-   "reason": "OK(1904KB/3.0s, 直播推进)"
+   "reason": "OK(1904KB/3.8s, 直播推进)"
   },
   {
    "channel": "纬来体育",
@@ -753,7 +753,7 @@
    "channel": "纬来体育",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=c0331d87d7f452e2&t=63773627755443505&line=0&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.6s)"
+   "reason": "OK(直连流 8192KB/3.7s)"
   },
   {
    "channel": "纬来育乐",
@@ -765,79 +765,79 @@
    "channel": "纬来育乐",
    "url": "https://live.catvod.com/live.php?id=videolandyule",
    "ok": true,
-   "reason": "OK(3730KB/0.6s, 直播推进)"
+   "reason": "OK(3730KB/0.3s, 直播推进)"
   },
   {
    "channel": "纬来育乐",
    "url": "http://62.210.89.250:24696/?id=93591d02f490f58c",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "纬来育乐",
    "url": "http://zby.lskk.top/cdnlive.php?mode=play&id=74cc4c3b644c367a8b56dea754e67692&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W",
    "ok": false,
-   "reason": "流提前断开(2.1s)"
+   "reason": "流提前断开(3.7s)"
   },
   {
    "channel": "纬来育乐",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=74cc4c3b644c367a&t=447241286617493388&line=1&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/4.0s)"
+   "reason": "OK(直连流 8192KB/3.7s)"
   },
   {
    "channel": "Viutv",
    "url": "http://r.jdshipin.com/vSJvl",
-   "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 1125->1125)"
   },
   {
    "channel": "Viutv",
    "url": "http://r.jdshipin.com/TcKr2",
-   "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 1125->1125)"
   },
   {
    "channel": "Viutv",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
-   "ok": true,
-   "reason": "OK(4608KB/0.5s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 1125->1125)"
   },
   {
    "channel": "Viutv",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv2",
-   "ok": true,
-   "reason": "OK(4608KB/0.5s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 1125->1125)"
   },
   {
    "channel": "Viutv",
    "url": "https://10.fast.hidns.vip/163189/viu/",
-   "ok": true,
-   "reason": "OK(4608KB/0.5s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 1125->1125)"
   },
   {
    "channel": "Viutv",
    "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv",
    "ok": true,
-   "reason": "OK(直连流 5888KB/8.0s)"
+   "reason": "OK(直连流 5248KB/8.0s)"
   },
   {
    "channel": "Viutv",
    "url": "http://cdn5.163189.xyz/163189/viu",
-   "ok": true,
-   "reason": "OK(4608KB/0.5s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 1125->1125)"
   },
   {
    "channel": "Viutv",
    "url": "https://cdn.qd.je/163189.php?id=viu",
-   "ok": true,
-   "reason": "OK(4608KB/0.4s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 1125->1125)"
   },
   {
    "channel": "Viutv",
    "url": "http://php.jdshipin.com:8880/PLTV/iptv.php?id=viutv",
-   "ok": true,
-   "reason": "OK(4608KB/0.7s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 1125->1125)"
   },
   {
    "channel": "Viutv",
@@ -855,25 +855,19 @@
    "channel": "Viutv",
    "url": "https://hrtv.118138.xyz/hr/VklVVFY.m3u8",
    "ok": true,
-   "reason": "OK(3801KB/4.0s, 直播推进)"
+   "reason": "OK(3529KB/4.0s, 直播推进)"
   },
   {
    "channel": "Viutv",
    "url": "http://ktpremium.world:2095/live/80996723/20332/870528.ts",
    "ok": false,
-   "reason": "流提前断开(0.7s)"
-  },
-  {
-   "channel": "Viutv",
-   "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=11&s=2",
-   "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "无线新闻",
    "url": "http://r.jdshipin.com/CkuBd",
    "ok": false,
-   "reason": "直播停滞(seq 5987724->5987724)"
+   "reason": "直播停滞(seq 5998003->5998003)"
   },
   {
    "channel": "无线新闻",
@@ -891,7 +885,7 @@
    "channel": "无线新闻",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=wxxw",
    "ok": false,
-   "reason": "直播停滞(seq 5987724->5987724)"
+   "reason": "直播停滞(seq 5998003->5998003)"
   },
   {
    "channel": "无线新闻",
@@ -903,31 +897,31 @@
    "channel": "无线新闻",
    "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv",
    "ok": true,
-   "reason": "OK(直连流 2880KB/8.0s)"
+   "reason": "OK(直连流 3008KB/8.3s)"
   },
   {
    "channel": "无线新闻",
    "url": "https://cdn6.cc.cd/163189/wxxw",
    "ok": false,
-   "reason": "直播停滞(seq 5987724->5987724)"
+   "reason": "直播停滞(seq 5998003->5998003)"
   },
   {
    "channel": "无线新闻",
    "url": "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
    "ok": false,
-   "reason": "直播停滞(seq 3094008->3094008)"
+   "reason": "直播停滞(seq 3102259->3102259)"
   },
   {
    "channel": "无线新闻",
    "url": "https://cdn6.cc.cd/163189/wxxwt",
    "ok": false,
-   "reason": "直播停滞(seq 638649->638649)"
+   "reason": "直播停滞(seq 645519->645519)"
   },
   {
    "channel": "无线新闻",
    "url": "https://cdn.qd.je/163189.php?id=wxxw",
    "ok": false,
-   "reason": "直播停滞(seq 5987724->5987724)"
+   "reason": "直播停滞(seq 5998003->5998003)"
   },
   {
    "channel": "无线新闻",
@@ -939,7 +933,7 @@
    "channel": "无线新闻",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw",
    "ok": false,
-   "reason": "直播停滞(seq 5987724->5987724)"
+   "reason": "直播停滞(seq 5998003->5998003)"
   },
   {
    "channel": "无线新闻",
@@ -954,16 +948,10 @@
    "reason": "连接失败: HTTPError"
   },
   {
-   "channel": "无线新闻",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/492389.ts",
-   "ok": false,
-   "reason": "流提前断开(1.4s)"
-  },
-  {
    "channel": "三立新闻",
    "url": "https://epg.pw/stream/6b49e3faa38adda85abab446f032dc1e686baa0760a9cfa66e2df8fd6fe3b445.m3u8",
-   "ok": false,
-   "reason": "连接失败: TimeoutError"
+   "ok": true,
+   "reason": "OK(1904KB/3.2s, 直播推进)"
   },
   {
    "channel": "三立新闻",
@@ -992,8 +980,8 @@
   {
    "channel": "三立新闻",
    "url": "https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8",
-   "ok": false,
-   "reason": "子流连接失败"
+   "ok": true,
+   "reason": "OK(1889KB/4.1s, 直播推进)"
   },
   {
    "channel": "三立新闻",
@@ -1016,14 +1004,8 @@
   {
    "channel": "三立新闻",
    "url": "http://ktpremium.world:2095/live/80996723/20332/515184.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/1.0s)"
-  },
-  {
-   "channel": "三立新闻",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/515185.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.9s)"
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "三立新闻",
@@ -1035,7 +1017,7 @@
    "channel": "东森超视",
    "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
    "ok": true,
-   "reason": "OK(2599KB/1.6s, 直播推进)"
+   "reason": "OK(2616KB/1.1s, 直播推进)"
   },
   {
    "channel": "东森超视",
@@ -1053,13 +1035,13 @@
    "channel": "东森超视",
    "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.6s, 直播推进)"
+   "reason": "OK(4608KB/6.0s, 直播推进)"
   },
   {
    "channel": "东森超视",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=163e6c3e3bd21f2b&t=821978311924458288&line=0&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.7s)"
+   "reason": "OK(直连流 8192KB/3.5s)"
   },
   {
    "channel": "靖天资讯",
@@ -1077,19 +1059,19 @@
    "channel": "靖天资讯",
    "url": "http://4gtv.cnlive.club/channel/3fae463b/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/2.0s, 直播推进)"
+   "reason": "OK(406KB/2.2s, 直播推进)"
   },
   {
    "channel": "靖天资讯",
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/7.3s, 直播推进)"
+   "reason": "OK(3961KB/7.4s, 直播推进)"
   },
   {
    "channel": "靖天资讯",
    "url": "http://62.210.89.250:24696/?id=52f5bfe85f479260",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "靖天资讯",
@@ -1101,7 +1083,7 @@
    "channel": "靖天资讯",
    "url": "http://zby.lskk.top/cdnlive.php?mode=play&id=14cc21b7b4bf570db94cd3b91fa9dea6&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W",
    "ok": false,
-   "reason": "流提前断开(2.2s)"
+   "reason": "流提前断开(2.0s)"
   },
   {
    "channel": "纬来电影",
@@ -1119,7 +1101,7 @@
    "channel": "纬来电影",
    "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.6s, 直播推进)"
+   "reason": "OK(4608KB/8.0s, 直播推进)"
   },
   {
    "channel": "纬来电影",
@@ -1137,13 +1119,25 @@
    "channel": "纬来电影",
    "url": "http://zby.lskk.top/cdnlive.php?mode=play&id=79c7f8374ac31ebe8db8767247903099&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W",
    "ok": false,
-   "reason": "流提前断开(2.4s)"
+   "reason": "流提前断开(2.2s)"
   },
   {
    "channel": "纬来电影",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=fc7ad76c4c1e4938&t=571723351199299738&line=1&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.8s)"
+   "reason": "OK(直连流 8192KB/3.7s)"
+  },
+  {
+   "channel": "纬来电影",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/515159.ts",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
+  },
+  {
+   "channel": "纬来电影",
+   "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=fc7ad76c4c1e4938&t=930682800252461675&line=0&token=xxx",
+   "ok": true,
+   "reason": "OK(直连流 8192KB/3.6s)"
   },
   {
    "channel": "纬来电影",
@@ -1173,7 +1167,7 @@
    "channel": "靖天映画",
    "url": "http://4gtv.cnlive.club/channel/n610faa83/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.8s, 直播推进)"
+   "reason": "OK(406KB/1.9s, 直播推进)"
   },
   {
    "channel": "靖天映画",
@@ -1197,7 +1191,13 @@
    "channel": "靖天映画",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=28&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
+  },
+  {
+   "channel": "靖天映画",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/900862.ts",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "靖天戏剧",
@@ -1215,7 +1215,7 @@
    "channel": "靖天戏剧",
    "url": "http://4gtv.cnlive.club/channel/3f07b409/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.6s, 直播推进)"
+   "reason": "OK(406KB/2.0s, 直播推进)"
   },
   {
    "channel": "靖天戏剧",
@@ -1227,13 +1227,19 @@
    "channel": "靖天戏剧",
    "url": "http://62.210.89.250:24696/?id=7bb03341cdb60c9a",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "靖天戏剧",
    "url": "http://zby.lskk.top/cdnlive.php?mode=play&id=7523f262f2a702630ac401b50879c11c&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W",
    "ok": false,
-   "reason": "流提前断开(2.0s)"
+   "reason": "流提前断开(2.1s)"
+  },
+  {
+   "channel": "靖天戏剧",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/918600.ts",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "天映经典",
@@ -1256,8 +1262,8 @@
   {
    "channel": "天映经典",
    "url": "https://cdn3.indevs.in/stream/live/ccm/",
-   "ok": false,
-   "reason": "直播停滞(seq 10960->10960)"
+   "ok": true,
+   "reason": "OK(4573KB/0.4s, 直播推进)"
   },
   {
    "channel": "天映经典",
@@ -1275,7 +1281,7 @@
    "channel": "无线星河",
    "url": "http://r.jdshipin.com/Voac4",
    "ok": true,
-   "reason": "OK(4608KB/0.9s, 直播推进)"
+   "reason": "OK(4608KB/1.0s, 直播推进)"
   },
   {
    "channel": "无线星河",
@@ -1329,19 +1335,19 @@
    "channel": "东森洋片",
    "url": "https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.0s, 直播推进)"
+   "reason": "OK(4608KB/8.6s, 直播推进)"
   },
   {
    "channel": "东森洋片",
    "url": "http://62.210.89.250:24696/?id=dbf0177a68e4fbd7",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "东森洋片",
    "url": "http://45.192.97.170:8880/play/153416.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.7s, 直播推进)"
+   "reason": "OK(4608KB/7.4s, 直播推进)"
   },
   {
    "channel": "东森洋片",
@@ -1353,13 +1359,13 @@
    "channel": "东森洋片",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=404c047310e78077&t=1142712795347248801&line=1&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.5s)"
+   "reason": "OK(直连流 8192KB/3.6s)"
   },
   {
    "channel": "东森洋片",
-   "url": "https://iptv.yang-1989.xyz/tw/sdstcq.m3u8",
+   "url": "https://live.catvod.com/live.php?id=ettvwestern",
    "ok": true,
-   "reason": "OK(1536KB/0.1s, 直播推进)"
+   "reason": "OK(3730KB/0.3s, 直播推进)"
   },
   {
    "channel": "东森洋片",
@@ -1370,26 +1376,26 @@
   {
    "channel": "凤凰电影",
    "url": "http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ok": true,
-   "reason": "OK(4608KB/8.3s, 直播推进)"
+   "ok": false,
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "凤凰电影",
    "url": "http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv",
-   "ok": true,
-   "reason": "OK(4608KB/7.9s, 直播推进)"
+   "ok": false,
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "凤凰电影",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=3ea54960d444c595&t=53584109018891260&line=0&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.6s)"
+   "reason": "OK(直连流 8192KB/3.7s)"
   },
   {
    "channel": "凤凰电影",
    "url": "http://zby.lskk.top/cdnlive.php?mode=play&id=3ea54960d444c5950872b58000eeef4b&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W",
    "ok": false,
-   "reason": "流提前断开(2.0s)"
+   "reason": "流提前断开(2.2s)"
   },
   {
    "channel": "凤凰电影",
@@ -1406,8 +1412,8 @@
   {
    "channel": "星空卫视",
    "url": "http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ok": true,
-   "reason": "OK(4608KB/22.7s, 直播推进)"
+   "ok": false,
+   "reason": "分片拉取中断"
   },
   {
    "channel": "星空卫视",
@@ -1437,49 +1443,49 @@
    "channel": "TVBPearl",
    "url": "http://cdn5.163189.xyz/163189/mzt",
    "ok": false,
-   "reason": "直播停滞(seq 5312->5312)"
+   "reason": "直播停滞(seq 3075->3075)"
   },
   {
    "channel": "TVBPearl",
    "url": "http://cdn5.163189.xyz/163189/mztvtt",
-   "ok": false,
-   "reason": "直播停滞(seq 42->42)"
+   "ok": true,
+   "reason": "OK(4608KB/0.3s, 直播推进)"
   },
   {
    "channel": "TVBPearl",
    "url": "https://cdn3.indevs.in/stream/tvb/mzt/",
    "ok": false,
-   "reason": "直播停滞(seq 5312->5312)"
+   "reason": "直播停滞(seq 3075->3075)"
   },
   {
    "channel": "TVBPearl",
    "url": "http://r.jdshipin.com/ZQ4kN",
    "ok": false,
-   "reason": "直播停滞(seq 5312->5312)"
+   "reason": "直播停滞(seq 3075->3075)"
   },
   {
    "channel": "TVBPearl",
    "url": "http://php.jdshipin.com:8880/iptv.php?id=mzt",
    "ok": false,
-   "reason": "直播停滞(seq 5312->5312)"
+   "reason": "直播停滞(seq 3075->3075)"
   },
   {
    "channel": "TVBPearl",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=mzt",
    "ok": false,
-   "reason": "直播停滞(seq 5312->5312)"
+   "reason": "直播停滞(seq 3075->3075)"
   },
   {
    "channel": "TVBPearl",
    "url": "http://r.jdshipin.com/jUx8K",
-   "ok": false,
-   "reason": "直播停滞(seq 42->42)"
+   "ok": true,
+   "reason": "OK(4608KB/0.2s, 直播推进)"
   },
   {
    "channel": "TVBPearl",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=mzt",
    "ok": false,
-   "reason": "直播停滞(seq 5312->5312)"
+   "reason": "直播停滞(seq 3075->3075)"
   },
   {
    "channel": "TVBPearl",
@@ -1491,25 +1497,25 @@
    "channel": "TVBPearl",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=mzt2",
    "ok": false,
-   "reason": "直播停滞(seq 42->42)"
+   "reason": "直播停滞(seq 198->198)"
   },
   {
    "channel": "TVBPearl",
    "url": "https://cdn.qd.je/163189.php?id=mzt",
    "ok": false,
-   "reason": "直播停滞(seq 5312->5312)"
+   "reason": "直播停滞(seq 3075->3075)"
   },
   {
    "channel": "TVBPearl",
    "url": "http://r.jdshipin.com/GeWKr?id=mzt720",
    "ok": false,
-   "reason": "直播停滞(seq 368576->368576)"
+   "reason": "直播停滞(seq 378532->378532)"
   },
   {
    "channel": "TVBPearl",
    "url": "http://112.92.129.96:9898/hls/110/index.m3u8",
-   "ok": true,
-   "reason": "OK(4608KB/14.0s, 直播推进)"
+   "ok": false,
+   "reason": "分片拉取中断"
   },
   {
    "channel": "TVBPearl",
@@ -1527,13 +1533,13 @@
    "channel": "TVBPearl",
    "url": "http://122.152.202.33/s/81a8a44f/index.m3u8?id=23",
    "ok": true,
-   "reason": "OK(406KB/1.7s, 直播推进)"
+   "reason": "OK(406KB/2.0s, 直播推进)"
   },
   {
    "channel": "TVBPearl",
    "url": "http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ok": true,
-   "reason": "OK(3136KB/32.4s, 直播推进)"
+   "ok": false,
+   "reason": "分片拉取中断"
   },
   {
    "channel": "TVBPearl",
@@ -1545,37 +1551,37 @@
    "channel": "TVBPearl",
    "url": "http://ktpremium.world:2095/live/80996723/20332/492386.ts",
    "ok": false,
-   "reason": "流提前断开(2.1s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "TVBPearl",
    "url": "http://tv.cloudcdn.me:80/live.ts?channelId=133058&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6",
-   "ok": false,
-   "reason": "流提前断开(5.2s)"
+   "ok": true,
+   "reason": "OK(直连流 8192KB/1.7s)"
   },
   {
    "channel": "TVBPlus",
    "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv",
    "ok": true,
-   "reason": "OK(直连流 5504KB/8.2s)"
+   "reason": "OK(直连流 4416KB/8.0s)"
   },
   {
    "channel": "TVBPlus",
    "url": "http://cdn5.163189.xyz/163189/tvbp",
    "ok": false,
-   "reason": "直播停滞(seq 200->200)"
+   "reason": "直播停滞(seq 2281->2281)"
   },
   {
    "channel": "TVBPlus",
    "url": "http://cdn5.163189.xyz/163189/tvbpvtt",
-   "ok": false,
-   "reason": "直播停滞(seq 18->18)"
+   "ok": true,
+   "reason": "OK(4608KB/0.5s, 直播推进)"
   },
   {
    "channel": "TVBPlus",
    "url": "http://r.jdshipin.com/Nr5jq",
    "ok": false,
-   "reason": "直播停滞(seq 200->200)"
+   "reason": "直播停滞(seq 2281->2281)"
   },
   {
    "channel": "TVBPlus",
@@ -1587,13 +1593,13 @@
    "channel": "TVBPlus",
    "url": "http://167.88.62.43:64012/0.ts",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.9s)"
+   "reason": "OK(直连流 8192KB/4.7s)"
   },
   {
    "channel": "TVBPlus",
    "url": "https://cdn.qd.je/163189.php?id=tvbp",
    "ok": false,
-   "reason": "直播停滞(seq 200->200)"
+   "reason": "直播停滞(seq 2281->2281)"
   },
   {
    "channel": "TVBPlus",
@@ -1604,20 +1610,20 @@
   {
    "channel": "TVBPlus",
    "url": "http://r.jdshipin.com/ndGgS",
-   "ok": false,
-   "reason": "直播停滞(seq 18->18)"
+   "ok": true,
+   "reason": "OK(4608KB/0.2s, 直播推进)"
   },
   {
    "channel": "TVBPlus",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=tvbp",
    "ok": false,
-   "reason": "直播停滞(seq 200->200)"
+   "reason": "直播停滞(seq 2281->2281)"
   },
   {
    "channel": "TVBPlus",
    "url": "https://cdn3.indevs.in/stream/tvb/tvbp/",
    "ok": false,
-   "reason": "直播停滞(seq 200->200)"
+   "reason": "直播停滞(seq 2281->2281)"
   },
   {
    "channel": "TVBPlus",
@@ -1629,25 +1635,25 @@
    "channel": "TVBPlus",
    "url": "http://45.192.97.170:8880/play/37302.m3u8",
    "ok": true,
-   "reason": "OK(直连流 8192KB/4.5s)"
+   "reason": "OK(直连流 8192KB/3.7s)"
   },
   {
    "channel": "TVBPlus",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=421654433350041247&line=1&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.6s)"
+   "reason": "OK(直连流 8192KB/3.7s)"
   },
   {
    "channel": "TVBPlus",
    "url": "http://ktpremium.world:2095/live/80996723/20332/910934.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/1.0s)"
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "TVBPlus",
    "url": "https://vdm6-hw.nbgdsygs.com/live/h6-2.flv",
    "ok": true,
-   "reason": "OK(直连流 1664KB/8.2s)"
+   "reason": "OK(直连流 6528KB/8.0s)"
   },
   {
    "channel": "TVBPlus",
@@ -1659,19 +1665,13 @@
    "channel": "TVBPlus",
    "url": "http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAxMi8wLnRz&key=888",
    "ok": true,
-   "reason": "OK(直连流 8192KB/4.3s)"
+   "reason": "OK(直连流 8192KB/3.4s)"
   },
   {
    "channel": "TVBPlus",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=58c7f18e56cd65ef&t=864891801886160784&line=0&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.6s)"
-  },
-  {
-   "channel": "TVBPlus",
-   "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=2",
-   "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "OK(直连流 8192KB/3.7s)"
   },
   {
    "channel": "TVBPlus",
@@ -1683,49 +1683,49 @@
    "channel": "TVB星河",
    "url": "http://cdn5.163189.xyz/163189/tvbxh",
    "ok": false,
-   "reason": "直播停滞(seq 638247->638247)"
+   "reason": "直播停滞(seq 645118->645118)"
   },
   {
    "channel": "TVB星河",
    "url": "http://cdn5.163189.xyz/163189/tvbxh2",
-   "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 2519->2519)"
   },
   {
    "channel": "TVB星河",
    "url": "https://cdn3.indevs.in/stream/live/tvbxh/",
-   "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 2519->2519)"
   },
   {
    "channel": "TVB星河",
    "url": "http://r.jdshipin.com/Voac4",
-   "ok": true,
-   "reason": "OK(4608KB/0.7s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 2519->2519)"
   },
   {
    "channel": "TVB星河",
    "url": "http://cdn3.indevs.in/stream/live/tvbxh/",
    "ok": false,
-   "reason": "直播停滞(seq 19957->19957)"
+   "reason": "直播停滞(seq 2519->2519)"
   },
   {
    "channel": "TVB星河",
    "url": "https://cdn6.cc.cd/163189/tvbxh",
    "ok": false,
-   "reason": "直播停滞(seq 638247->638247)"
+   "reason": "直播停滞(seq 645118->645118)"
   },
   {
    "channel": "TVB星河",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=tvbxh",
    "ok": false,
-   "reason": "直播停滞(seq 638247->638247)"
+   "reason": "直播停滞(seq 645118->645118)"
   },
   {
    "channel": "TVB星河",
    "url": "https://cdn.qd.je/163189.php?id=tvbxh",
    "ok": false,
-   "reason": "直播停滞(seq 638247->638247)"
+   "reason": "直播停滞(seq 645118->645118)"
   },
   {
    "channel": "TVB星河",
@@ -1736,8 +1736,8 @@
   {
    "channel": "TVB星河",
    "url": "http://31.43.191.125:8080/restream/restream/34560",
-   "ok": false,
-   "reason": "连接失败: HTTPError"
+   "ok": true,
+   "reason": "OK(直连流 2816KB/9.5s)"
   },
   {
    "channel": "TVB星河",
@@ -1754,8 +1754,8 @@
   {
    "channel": "TVB星河",
    "url": "http://112.92.129.96:9898/hls/122/index.m3u8",
-   "ok": true,
-   "reason": "OK(4608KB/9.2s, 直播推进)"
+   "ok": false,
+   "reason": "分片拉取中断"
   },
   {
    "channel": "TVB星河",
@@ -1767,13 +1767,13 @@
    "channel": "TVB星河",
    "url": "http://ktpremium.world:2095/live/80996723/20332/492384.ts",
    "ok": false,
-   "reason": "流提前断开(0.7s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "TVB星河",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=2",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "TVB星河",
@@ -1785,19 +1785,19 @@
    "channel": "TVB星河",
    "url": "http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6",
    "ok": true,
-   "reason": "OK(直连流 8192KB/1.7s)"
+   "reason": "OK(直连流 8192KB/1.6s)"
   },
   {
    "channel": "TVB星河",
    "url": "http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6",
    "ok": true,
-   "reason": "OK(直连流 8192KB/1.5s)"
+   "reason": "OK(直连流 8192KB/2.0s)"
   },
   {
    "channel": "TVB星河",
-   "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=2",
-   "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "url": "http://120.198.95.220:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&down=1",
+   "ok": true,
+   "reason": "OK(1920KB/27.1s, 直播推进)"
   },
   {
    "channel": "TVB星河",
@@ -1815,55 +1815,55 @@
    "channel": "TVB翡翠台",
    "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv",
    "ok": true,
-   "reason": "OK(直连流 5056KB/8.1s)"
+   "reason": "OK(直连流 5376KB/8.0s)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "http://cdn5.163189.xyz/163189/jade",
    "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "reason": "OK(4608KB/0.3s, 直播推进)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "http://cdn5.163189.xyz/163189/hlfct",
-   "ok": false,
-   "reason": "直播停滞(seq 625758->625758)"
-  },
-  {
-   "channel": "TVB翡翠台",
-   "url": "http://cdn5.163189.xyz/163189/fct2",
-   "ok": false,
-   "reason": "直播停滞(seq 904->904)"
-  },
-  {
-   "channel": "TVB翡翠台",
-   "url": "https://cdn.qd.je/163189.php?id=jade",
    "ok": true,
    "reason": "OK(4608KB/0.6s, 直播推进)"
   },
   {
    "channel": "TVB翡翠台",
+   "url": "http://cdn5.163189.xyz/163189/fct2",
+   "ok": false,
+   "reason": "直播停滞(seq 1674->1674)"
+  },
+  {
+   "channel": "TVB翡翠台",
+   "url": "https://cdn.qd.je/163189.php?id=jade",
+   "ok": true,
+   "reason": "OK(4608KB/0.2s, 直播推进)"
+  },
+  {
+   "channel": "TVB翡翠台",
    "url": "http://r.jdshipin.com/GeWKr",
    "ok": false,
-   "reason": "直播停滞(seq 368576->368576)"
+   "reason": "直播停滞(seq 378532->378532)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "http://r.jdshipin.com/qClQf",
    "ok": false,
-   "reason": "直播停滞(seq 368576->368576)"
+   "reason": "直播停滞(seq 378532->378532)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "http://r.jdshipin.com/qrfbg",
    "ok": false,
-   "reason": "直播停滞(seq 904->904)"
+   "reason": "直播停滞(seq 1674->1674)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "https://cdn3.indevs.in/stream/live/hlt/",
-   "ok": false,
-   "reason": "直播停滞(seq 34637->34637)"
+   "ok": true,
+   "reason": "OK(4608KB/0.6s, 直播推进)"
   },
   {
    "channel": "TVB翡翠台",
@@ -1875,55 +1875,55 @@
    "channel": "TVB翡翠台",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3",
    "ok": true,
-   "reason": "OK(4608KB/0.9s, 直播推进)"
+   "reason": "OK(4608KB/0.5s, 直播推进)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "https://cdn6.cc.cd/163189/fct",
    "ok": false,
-   "reason": "直播停滞(seq 368576->368576)"
+   "reason": "直播停滞(seq 378532->378532)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct",
-   "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 378532->378532)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct4",
    "ok": false,
-   "reason": "直播停滞(seq 318->318)"
+   "reason": "直播停滞(seq 28->28)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct3",
    "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "reason": "OK(4608KB/0.4s, 直播推进)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "https://cdn.qd.je/163189.php?id=fct",
-   "ok": true,
-   "reason": "OK(4608KB/0.5s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 378532->378532)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct2",
    "ok": false,
-   "reason": "直播停滞(seq 904->904)"
+   "reason": "直播停滞(seq 1674->1674)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "https://cdn3.indevs.in/stream/tvb/fct/",
    "ok": false,
-   "reason": "直播停滞(seq 904->904)"
+   "reason": "直播停滞(seq 1674->1674)"
   },
   {
    "channel": "TVB翡翠台",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fct",
-   "ok": true,
-   "reason": "OK(4608KB/0.9s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 378532->378532)"
   },
   {
    "channel": "TVB翡翠台",
@@ -1953,19 +1953,19 @@
    "channel": "TVB经典台",
    "url": "https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8",
    "ok": true,
-   "reason": "OK(1678KB/3.3s, 直播推进)"
+   "reason": "OK(2726KB/4.2s, 直播推进)"
   },
   {
    "channel": "TVBS",
    "url": "http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.7s, 直播推进)"
+   "reason": "OK(406KB/1.8s, 直播推进)"
   },
   {
    "channel": "TVBS",
    "url": "https://hrtv.118138.xyz/hr/VFZCUw.m3u8",
-   "ok": true,
-   "reason": "OK(4608KB/7.0s, 直播推进)"
+   "ok": false,
+   "reason": "分片拉取中断"
   },
   {
    "channel": "TVBS",
@@ -1983,31 +1983,31 @@
    "channel": "TVBS",
    "url": "http://62.210.89.250:24696/?id=3f1552c7596f1f9a",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "TVBS",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=17&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "TVBS",
    "url": "http://ktpremium.world:2095/live/80996723/20332/870537.ts",
    "ok": false,
-   "reason": "流提前断开(1.5s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "TVBS",
    "url": "http://50.7.38.210:8072/tvbs/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946",
-   "ok": true,
-   "reason": "OK(4608KB/6.0s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 1797946333->1797946333)"
   },
   {
    "channel": "TVBS新闻台",
    "url": "http://4gtv.cnlive.club/channel/n1ea96b20/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.7s, 直播推进)"
+   "reason": "OK(406KB/2.0s, 直播推进)"
   },
   {
    "channel": "TVBS新闻台",
@@ -2019,7 +2019,7 @@
    "channel": "TVBS新闻台",
    "url": "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/4.5s, 直播推进)"
+   "reason": "OK(4608KB/5.0s, 直播推进)"
   },
   {
    "channel": "TVBS新闻台",
@@ -2048,20 +2048,20 @@
   {
    "channel": "TVBS新闻台",
    "url": "http://ktpremium.world:2095/live/80996723/20332/870536.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/1.0s)"
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "NowJelli",
    "url": "http://ktpremium.world:2095/live/80996723/20332/910952.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.9s)"
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "八大娱乐台",
    "url": "https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "连接失败: TimeoutError"
   },
   {
    "channel": "八大娱乐台",
@@ -2079,7 +2079,7 @@
    "channel": "八大娱乐台",
    "url": "http://62.210.89.250:24696/?id=2ca3df55a33c421d",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "八大戏剧台",
@@ -2103,13 +2103,7 @@
    "channel": "八大戏剧台",
    "url": "http://62.210.89.250:24696/?id=2879d592d7a5fe35",
    "ok": false,
-   "reason": "HTML错误页"
-  },
-  {
-   "channel": "八大戏剧台",
-   "url": "https://hrtv.118138.xyz/hr/5YWr5aSn5oiP5Ymn.m3u8",
-   "ok": true,
-   "reason": "OK(4608KB/6.3s, 直播推进)"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "八大第一台",
@@ -2131,27 +2125,33 @@
   },
   {
    "channel": "八大第一台",
-   "url": "https://hrtv.118138.xyz/hr/5YWr5aSn56ys5LiA5Y-w.m3u8",
-   "ok": true,
-   "reason": "OK(4608KB/6.2s, 直播推进)"
+   "url": "http://45.192.97.170:8880/play/339440.m3u8",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "八大精彩台",
    "url": "http://45.192.97.170:8880/play/1329.m3u8",
    "ok": false,
-   "reason": "直播停滞(seq 1797908636->1797908636)"
+   "reason": "直播停滞(seq 1797991129->1797991129)"
   },
   {
    "channel": "八大精彩台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=46&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
+  },
+  {
+   "channel": "八大精彩台",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/995280.ts",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "八大综合台",
    "url": "https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.2s, 直播推进)"
+   "reason": "OK(4608KB/8.1s, 直播推进)"
   },
   {
    "channel": "八大综合台",
@@ -2172,12 +2172,6 @@
    "reason": "连接失败: HTTPError"
   },
   {
-   "channel": "八大综合台",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/995281.ts",
-   "ok": false,
-   "reason": "流提前断开(0.9s)"
-  },
-  {
    "channel": "八大综艺台",
    "url": "https://tv.iill.top/litv/4gtv-4gtv039",
    "ok": false,
@@ -2187,7 +2181,7 @@
    "channel": "八大综艺台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=47&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "三立台湾台",
@@ -2217,13 +2211,7 @@
    "channel": "三立台湾台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=51&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
-  },
-  {
-   "channel": "三立台湾台",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/1003298.ts",
-   "ok": false,
-   "reason": "流提前断开(1.8s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "三立戏剧",
@@ -2235,13 +2223,13 @@
    "channel": "三立戏剧",
    "url": "http://ktpremium.world:2095/live/80996723/20332/918593.ts",
    "ok": false,
-   "reason": "流提前断开(0.7s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "三立综合台",
    "url": "http://4gtv.cnlive.club/channel/45c7d3e3/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.7s, 直播推进)"
+   "reason": "OK(406KB/1.8s, 直播推进)"
   },
   {
    "channel": "三立综合台",
@@ -2259,13 +2247,13 @@
    "channel": "三立综合台",
    "url": "https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8",
    "ok": false,
-   "reason": "子流连接失败"
+   "reason": "连接失败: TimeoutError"
   },
   {
    "channel": "三立综合台",
-   "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=52&s=3",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/877054.ts",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "三立综合台",
@@ -2287,24 +2275,6 @@
   },
   {
    "channel": "三立都会台",
-   "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=53&s=3",
-   "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
-  },
-  {
-   "channel": "三立都会台",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/1003300.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.9s)"
-  },
-  {
-   "channel": "三立都会台",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/1113874.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/1.3s)"
-  },
-  {
-   "channel": "三立都会台",
    "url": "http://live4play.uk/livehttpplay?channel_id=20100",
    "ok": false,
    "reason": "连接失败: URLError"
@@ -2319,25 +2289,19 @@
    "channel": "中天亚洲台",
    "url": "http://ktpremium.world:2095/live/80996723/20332/25987.ts",
    "ok": false,
-   "reason": "流提前断开(1.3s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "中天亚洲台",
    "url": "http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=133119",
    "ok": true,
-   "reason": "OK(直连流 8192KB/5.1s)"
+   "reason": "OK(直连流 8192KB/1.8s)"
   },
   {
    "channel": "中天亚洲台",
    "url": "http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:F2:0F:96&channelId=133119",
    "ok": true,
-   "reason": "OK(直连流 8192KB/2.2s)"
-  },
-  {
-   "channel": "中天亚洲台",
-   "url": "http://194.147.100.152/jsy/p3.php/?id=twMZoDpMXCg3S7IXKeu89w&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.6s)"
+   "reason": "OK(直连流 8192KB/1.8s)"
   },
   {
    "channel": "中天亚洲台",
@@ -2349,7 +2313,7 @@
    "channel": "中天娱乐台",
    "url": "https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.4s, 直播推进)"
+   "reason": "OK(4608KB/7.7s, 直播推进)"
   },
   {
    "channel": "中天娱乐台",
@@ -2365,18 +2329,6 @@
   },
   {
    "channel": "中天娱乐台",
-   "url": "http://194.147.100.152/jsy/p3.php/?id=Ea8Jx_71a6JTm2Dhrd_DsQ&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.6s)"
-  },
-  {
-   "channel": "中天娱乐台",
-   "url": "https://iptv.yang-1989.xyz/tw/zzmfbv.m3u8",
-   "ok": true,
-   "reason": "OK(1536KB/0.1s, 直播推进)"
-  },
-  {
-   "channel": "中天娱乐台",
    "url": "https://gdfire2.67890123.cn:8088/live/ztxw201.m3u8",
    "ok": false,
    "reason": "连接失败: URLError"
@@ -2385,7 +2337,7 @@
    "channel": "中天新闻台",
    "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
    "ok": true,
-   "reason": "OK(直连流 2432KB/8.3s)"
+   "reason": "OK(直连流 2496KB/8.0s)"
   },
   {
    "channel": "中天新闻台",
@@ -2403,7 +2355,7 @@
    "channel": "中天新闻台",
    "url": "http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.8s, 直播推进)"
+   "reason": "OK(406KB/1.7s, 直播推进)"
   },
   {
    "channel": "中天新闻台",
@@ -2439,7 +2391,7 @@
    "channel": "中天新闻台",
    "url": "http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL3p0eHcuZmx2&key=888",
    "ok": true,
-   "reason": "OK(直连流 2624KB/8.6s)"
+   "reason": "OK(直连流 2688KB/8.4s)"
   },
   {
    "channel": "中天新闻台",
@@ -2475,31 +2427,31 @@
    "channel": "中天新闻台",
    "url": "http://dev.sugonedu.com:8081/live/999ztxw.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/22.9s, 直播推进)"
+   "reason": "OK(4608KB/20.9s, 直播推进)"
   },
   {
    "channel": "中天新闻台",
    "url": "https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8",
-   "ok": false,
-   "reason": "子流连接失败"
+   "ok": true,
+   "reason": "OK(4596KB/4.3s, 直播推进)"
   },
   {
    "channel": "中天新闻台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "中天新闻台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=141&s=11",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "中天新闻台",
    "url": "http://ktpremium.world:2095/live/80996723/20332/870539.ts",
    "ok": false,
-   "reason": "流提前断开(0.6s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "中天新闻台",
@@ -2517,25 +2469,13 @@
    "channel": "中天综合台",
    "url": "http://ktpremium.world:2095/live/80996723/20332/1003299.ts",
    "ok": false,
-   "reason": "流提前断开(1.0s)"
-  },
-  {
-   "channel": "中天综合台",
-   "url": "http://194.147.100.152/jsy/p3.php/?id=6-XF526IpeH2zJKtNpLiuA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.6s)"
-  },
-  {
-   "channel": "中天综合台",
-   "url": "https://iptv.yang-1989.xyz/tw/8vnhcd.m3u8",
-   "ok": true,
-   "reason": "OK(1536KB/0.2s, 直播推进)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "中视",
    "url": "http://4gtv.cnlive.club/channel/n722644d8/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.7s, 直播推进)"
+   "reason": "OK(406KB/1.9s, 直播推进)"
   },
   {
    "channel": "中视",
@@ -2547,7 +2487,7 @@
    "channel": "中视",
    "url": "https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8",
    "ok": true,
-   "reason": "OK(4373KB/6.0s, 直播推进)"
+   "reason": "OK(4482KB/7.7s, 直播推进)"
   },
   {
    "channel": "中视",
@@ -2565,25 +2505,13 @@
    "channel": "中视",
    "url": "http://62.210.89.250:24696/?id=57d3d6ca11d35ecd",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "中视",
    "url": "http://211.72.174.95:8113/0.ts",
    "ok": true,
-   "reason": "OK(直连流 2496KB/8.1s)"
-  },
-  {
-   "channel": "中视",
-   "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=16&s=3",
-   "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
-  },
-  {
-   "channel": "中视",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/515019.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.9s)"
+   "reason": "OK(直连流 2496KB/8.0s)"
   },
   {
    "channel": "中视新闻",
@@ -2595,7 +2523,7 @@
    "channel": "中视新闻",
    "url": "http://4gtv.cnlive.club/channel/7e6461d6/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.7s, 直播推进)"
+   "reason": "OK(406KB/1.8s, 直播推进)"
   },
   {
    "channel": "中视新闻",
@@ -2612,8 +2540,8 @@
   {
    "channel": "中视新闻",
    "url": "https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8",
-   "ok": false,
-   "reason": "子流连接失败"
+   "ok": true,
+   "reason": "OK(1390KB/3.7s, 直播推进)"
   },
   {
    "channel": "中视新闻",
@@ -2625,7 +2553,7 @@
    "channel": "中视新闻",
    "url": "http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946",
    "ok": true,
-   "reason": "OK(4264KB/12.4s, 直播推进)"
+   "reason": "OK(4608KB/6.3s, 直播推进)"
   },
   {
    "channel": "中视新闻",
@@ -2637,7 +2565,7 @@
    "channel": "中视经典",
    "url": "http://167.88.62.43:64008/0.ts",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.9s)"
+   "reason": "OK(直连流 8192KB/4.5s)"
   },
   {
    "channel": "中视经典",
@@ -2667,19 +2595,25 @@
    "channel": "中视经典",
    "url": "http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwOC8wLnRz&key=888",
    "ok": true,
-   "reason": "OK(直连流 8192KB/2.9s)"
+   "reason": "OK(直连流 8192KB/3.1s)"
   },
   {
    "channel": "中视经典",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=8",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
+  },
+  {
+   "channel": "中视经典",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/726090.ts",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "中视菁采台",
    "url": "http://167.88.62.43:64009/0.ts",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.9s)"
+   "reason": "OK(直连流 8192KB/2.9s)"
   },
   {
    "channel": "中视菁采台",
@@ -2709,7 +2643,13 @@
    "channel": "中视菁采台",
    "url": "http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwOS8wLnRz&key=888",
    "ok": true,
-   "reason": "OK(直连流 8192KB/5.7s)"
+   "reason": "OK(直连流 8192KB/4.6s)"
+  },
+  {
+   "channel": "中视菁采台",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/684837.ts",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "中视菁采台",
@@ -2763,7 +2703,7 @@
    "channel": "民视",
    "url": "https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8",
    "ok": true,
-   "reason": "OK(4410KB/6.3s, 直播推进)"
+   "reason": "OK(4351KB/7.2s, 直播推进)"
   },
   {
    "channel": "民视",
@@ -2775,19 +2715,19 @@
    "channel": "民视",
    "url": "http://211.72.174.95:8115/0.ts",
    "ok": true,
-   "reason": "OK(直连流 2688KB/8.2s)"
+   "reason": "OK(直连流 2560KB/8.3s)"
   },
   {
    "channel": "民视",
    "url": "http://ktpremium.world:2095/live/80996723/20332/515015.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.9s)"
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "民视台湾台",
    "url": "http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.8s, 直播推进)"
+   "reason": "OK(406KB/1.7s, 直播推进)"
   },
   {
    "channel": "民视台湾台",
@@ -2799,7 +2739,13 @@
    "channel": "民视台湾台",
    "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8",
    "ok": true,
-   "reason": "OK(3885KB/5.6s, 直播推进)"
+   "reason": "OK(3194KB/6.6s, 直播推进)"
+  },
+  {
+   "channel": "民视台湾台",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/918589.ts",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "民视台湾台",
@@ -2823,13 +2769,13 @@
    "channel": "民视影剧台",
    "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.8s, 直播推进)"
+   "reason": "OK(4424KB/7.5s, 直播推进)"
   },
   {
    "channel": "民视影剧台",
    "url": "http://62.210.89.250:24696/?id=9f6bf5c055af9fb1",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "民视影剧台",
@@ -2853,13 +2799,13 @@
    "channel": "民视新闻台",
    "url": "http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8",
    "ok": true,
-   "reason": "OK(2625KB/1.2s, 直播推进)"
+   "reason": "OK(2841KB/4.9s, 直播推进)"
   },
   {
    "channel": "民视新闻台",
    "url": "http://38.64.72.148/hls/modn/list/4012/playlist.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/7.4s, 直播推进)"
+   "reason": "OK(4608KB/4.8s, 直播推进)"
   },
   {
    "channel": "民视新闻台",
@@ -2871,19 +2817,19 @@
    "channel": "民视新闻台",
    "url": "http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8",
    "ok": true,
-   "reason": "OK(2625KB/3.7s, 直播推进)"
+   "reason": "OK(2841KB/2.0s, 直播推进)"
   },
   {
    "channel": "民视新闻台",
    "url": "http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/7.8s, 直播推进)"
+   "reason": "OK(4608KB/2.7s, 直播推进)"
   },
   {
    "channel": "民视新闻台",
    "url": "http://38.64.72.148:80/hls/modn/list/4012/playlist.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/4.6s, 直播推进)"
+   "reason": "OK(4608KB/5.3s, 直播推进)"
   },
   {
    "channel": "民视新闻台",
@@ -2894,8 +2840,8 @@
   {
    "channel": "民视新闻台",
    "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8",
-   "ok": false,
-   "reason": "子流连接失败"
+   "ok": true,
+   "reason": "OK(1212KB/3.4s, 直播推进)"
   },
   {
    "channel": "民视新闻台",
@@ -2907,43 +2853,25 @@
    "channel": "民视新闻台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=7&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "民视新闻台",
    "url": "http://45.192.97.170:8880/play/1312.m3u8",
    "ok": false,
-   "reason": "直播停滞(seq 1797908644->1797908644)"
+   "reason": "直播停滞(seq 1797991135->1797991135)"
   },
   {
    "channel": "民视新闻台",
    "url": "http://211.72.174.95:8117/0.ts",
    "ok": true,
-   "reason": "OK(直连流 4864KB/8.1s)"
+   "reason": "OK(直连流 4800KB/8.0s)"
   },
   {
    "channel": "民视新闻台",
    "url": "http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946",
    "ok": true,
-   "reason": "OK(4608KB/7.2s, 直播推进)"
-  },
-  {
-   "channel": "民视新闻台",
-   "url": "https://meilikeai.cn/krhygeg7",
-   "ok": true,
-   "reason": "OK(2870KB/0.7s, 直播推进)"
-  },
-  {
-   "channel": "民视新闻台",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/515191.ts",
-   "ok": false,
-   "reason": "流提前断开(0.4s)"
-  },
-  {
-   "channel": "民视新闻台",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/515192.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.9s)"
+   "reason": "OK(4608KB/6.3s, 直播推进)"
   },
   {
    "channel": "民视新闻台",
@@ -2961,13 +2889,13 @@
    "channel": "民视旅游台",
    "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.5s, 直播推进)"
+   "reason": "OK(4608KB/7.2s, 直播推进)"
   },
   {
    "channel": "民视第一台",
    "url": "http://4gtv.cnlive.club/channel/nc56ba28/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.7s, 直播推进)"
+   "reason": "OK(406KB/1.8s, 直播推进)"
   },
   {
    "channel": "民视第一台",
@@ -2979,13 +2907,13 @@
    "channel": "民视第一台",
    "url": "https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8",
    "ok": true,
-   "reason": "OK(3342KB/5.6s, 直播推进)"
+   "reason": "OK(3088KB/6.5s, 直播推进)"
   },
   {
    "channel": "民视第一台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=42&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "民视第一台",
@@ -2997,7 +2925,7 @@
    "channel": "民视综艺台",
    "url": "http://4gtv.cnlive.club/channel/nc46cff5/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.6s, 直播推进)"
+   "reason": "OK(406KB/1.7s, 直播推进)"
   },
   {
    "channel": "民视综艺台",
@@ -3014,14 +2942,14 @@
   {
    "channel": "民视综艺台",
    "url": "https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8",
-   "ok": false,
-   "reason": "连接失败: HTTPError"
+   "ok": true,
+   "reason": "OK(4608KB/8.4s, 直播推进)"
   },
   {
    "channel": "民视综艺台",
    "url": "http://45.192.97.170:8880/play/1321.m3u8",
    "ok": false,
-   "reason": "直播停滞(seq 1797908646->1797908646)"
+   "reason": "直播停滞(seq 1797991136->1797991136)"
   },
   {
    "channel": "民视综艺台",
@@ -3033,7 +2961,7 @@
    "channel": "公视",
    "url": "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.6s, 直播推进)"
+   "reason": "OK(3942KB/7.0s, 直播推进)"
   },
   {
    "channel": "公视",
@@ -3045,7 +2973,7 @@
    "channel": "公视",
    "url": "http://62.210.89.250:24696/?id=a8f6b8feac3df58a",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "公视",
@@ -3063,7 +2991,7 @@
    "channel": "公视2",
    "url": "http://62.210.89.250:24696/?id=e0fe9b2bd4f471e1",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "公视戏剧",
@@ -3075,13 +3003,7 @@
    "channel": "东森幼幼台",
    "url": "http://62.210.89.250:24696/?id=c1e9f8f44748a771",
    "ok": false,
-   "reason": "HTML错误页"
-  },
-  {
-   "channel": "东森幼幼台",
-   "url": "https://iptv.yang-1989.xyz/tw/gp368x.m3u8",
-   "ok": true,
-   "reason": "OK(1536KB/0.2s, 直播推进)"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "东森戏剧台",
@@ -3103,15 +3025,9 @@
   },
   {
    "channel": "东森戏剧台",
-   "url": "https://iptv.yang-1989.xyz/tw/epdep5.m3u8",
-   "ok": true,
-   "reason": "OK(1536KB/0.2s, 直播推进)"
-  },
-  {
-   "channel": "东森戏剧台",
    "url": "http://ktpremium.world:2095/live/80996723/20332/1003296.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/1.0s)"
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "东森戏剧台",
@@ -3140,8 +3056,8 @@
   {
    "channel": "东森新闻台",
    "url": "https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8",
-   "ok": false,
-   "reason": "子流连接失败"
+   "ok": true,
+   "reason": "OK(965KB/2.8s, 直播推进)"
   },
   {
    "channel": "东森新闻台",
@@ -3159,7 +3075,7 @@
    "channel": "东森新闻台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "东森新闻台",
@@ -3171,37 +3087,31 @@
    "channel": "东森新闻台",
    "url": "http://211.72.174.95:8138/0.ts",
    "ok": true,
-   "reason": "OK(直连流 2752KB/8.2s)"
+   "reason": "OK(直连流 2688KB/8.0s)"
   },
   {
    "channel": "东森新闻台",
    "url": "http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946",
-   "ok": false,
-   "reason": "直播停滞(seq 1797908219->1797908219)"
-  },
-  {
-   "channel": "东森新闻台",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/1003297.ts",
-   "ok": false,
-   "reason": "流提前断开(2.3s)"
-  },
-  {
-   "channel": "东森新闻台",
-   "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=524d539ec5fb663b&t=802204363905019412&line=2&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.7s)"
-  },
-  {
-   "channel": "东森新闻台",
-   "url": "https://my5353.com/dsxw",
-   "ok": false,
-   "reason": "流提前断开(0.1s)"
+   "reason": "OK(4608KB/6.2s, 直播推进)"
   },
   {
    "channel": "东森新闻台",
    "url": "http://ktpremium.world:2095/live/80996723/20332/870544.ts",
    "ok": false,
-   "reason": "流提前断开(1.6s)"
+   "reason": "连接失败: HTTPError"
+  },
+  {
+   "channel": "东森新闻台",
+   "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=524d539ec5fb663b&t=802204363905019412&line=2&token=xxx",
+   "ok": true,
+   "reason": "OK(直连流 8192KB/3.6s)"
+  },
+  {
+   "channel": "东森新闻台",
+   "url": "https://my5353.com/dsxw",
+   "ok": false,
+   "reason": "流提前断开(0.0s)"
   },
   {
    "channel": "东森新闻台",
@@ -3231,7 +3141,7 @@
    "channel": "东森电影台",
    "url": "https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.4s, 直播推进)"
+   "reason": "OK(4608KB/7.8s, 直播推进)"
   },
   {
    "channel": "东森电影台",
@@ -3249,13 +3159,13 @@
    "channel": "东森电影台",
    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=1e378f2d1a49befa&t=599621670033330594&line=2&token=xxx",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.6s)"
+   "reason": "OK(直连流 8192KB/3.7s)"
   },
   {
    "channel": "东森电影台",
    "url": "https://my5353.com/dsdyt",
    "ok": false,
-   "reason": "流提前断开(0.1s)"
+   "reason": "流提前断开(0.0s)"
   },
   {
    "channel": "东森电影台",
@@ -3303,7 +3213,7 @@
    "channel": "东森综合台",
    "url": "https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "分片拉取中断"
   },
   {
    "channel": "东森综合台",
@@ -3363,31 +3273,25 @@
    "channel": "华视",
    "url": "http://4gtv.cnlive.club/channel/n721fc25a/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.7s, 直播推进)"
+   "reason": "OK(406KB/1.6s, 直播推进)"
   },
   {
    "channel": "华视",
    "url": "https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8",
    "ok": true,
-   "reason": "OK(4473KB/6.3s, 直播推进)"
+   "reason": "OK(4550KB/8.0s, 直播推进)"
   },
   {
    "channel": "华视",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=12&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "华视",
    "url": "http://211.72.174.95:8114/0.ts",
    "ok": true,
-   "reason": "OK(直连流 2560KB/8.1s)"
-  },
-  {
-   "channel": "华视",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/515017.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/1.1s)"
+   "reason": "OK(直连流 2496KB/8.0s)"
   },
   {
    "channel": "华视新闻",
@@ -3416,8 +3320,8 @@
   {
    "channel": "华视新闻",
    "url": "https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8",
-   "ok": false,
-   "reason": "子流连接失败"
+   "ok": true,
+   "reason": "OK(4608KB/7.2s, 直播推进)"
   },
   {
    "channel": "华视新闻",
@@ -3429,25 +3333,19 @@
    "channel": "华视新闻",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=3&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "华视新闻",
    "url": "http://45.192.97.170:8880/play/1311.m3u8",
    "ok": false,
-   "reason": "直播停滞(seq 1797908651->1797908651)"
-  },
-  {
-   "channel": "华视新闻",
-   "url": "http://194.147.100.152/jsy/p3.php/?id=Hz8JkQSrgZAifd92SHiiAA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.6s)"
+   "reason": "直播停滞(seq 1797991141->1797991141)"
   },
   {
    "channel": "华视新闻",
    "url": "http://ktpremium.world:2095/live/80996723/20332/918584.ts",
    "ok": false,
-   "reason": "流提前断开(2.3s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "华视新闻",
@@ -3477,7 +3375,7 @@
    "channel": "纬来戏剧台",
    "url": "http://62.210.89.250:24696/?id=65382ca4cc0342b3",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "纬来日本台",
@@ -3495,7 +3393,7 @@
    "channel": "纬来日本台",
    "url": "http://62.210.89.250:24696/?id=9e61d767954cc656",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "纬来精彩台",
@@ -3531,7 +3429,7 @@
    "channel": "纬来综合台",
    "url": "http://62.210.89.250:24696/?id=a7a383ea31dc308f",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "靖天卡通台",
@@ -3543,19 +3441,13 @@
    "channel": "靖天卡通台",
    "url": "http://62.210.89.250:24696/?id=0821154f8149fd93",
    "ok": false,
-   "reason": "HTML错误页"
-  },
-  {
-   "channel": "靖天卡通台",
-   "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=22&s=3",
-   "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "靖天国际",
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8",
-   "ok": true,
-   "reason": "OK(4608KB/6.8s, 直播推进)"
+   "ok": false,
+   "reason": "连接失败: TimeoutError"
   },
   {
    "channel": "靖天日本台",
@@ -3567,13 +3459,13 @@
    "channel": "靖天日本台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "靖天欢乐台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=27&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "靖天电影台",
@@ -3585,7 +3477,7 @@
    "channel": "靖天电影台",
    "url": "http://4gtv.cnlive.club/channel/3fcf6ae8/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.6s, 直播推进)"
+   "reason": "OK(406KB/1.7s, 直播推进)"
   },
   {
    "channel": "靖天电影台",
@@ -3602,14 +3494,14 @@
   {
    "channel": "靖天电影台",
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
-   "ok": true,
-   "reason": "OK(3796KB/6.0s, 直播推进)"
+   "ok": false,
+   "reason": "连接失败: TimeoutError"
   },
   {
    "channel": "靖天电影台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=30&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "靖天电影台",
@@ -3621,43 +3513,43 @@
    "channel": "靖天综合台",
    "url": "http://4gtv.cnlive.club/channel/3f6ecb92/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.6s, 直播推进)"
+   "reason": "OK(406KB/1.7s, 直播推进)"
   },
   {
    "channel": "靖天综合台",
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8",
-   "ok": true,
-   "reason": "OK(3947KB/5.9s, 直播推进)"
+   "ok": false,
+   "reason": "分片拉取中断"
   },
   {
    "channel": "靖天综合台",
    "url": "http://62.210.89.250:24696/?id=825f4877c24f8f14",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "靖天育乐台",
    "url": "http://4gtv.cnlive.club/channel/3f7d0a6e/index.m3u8?q=1782639885837",
    "ok": true,
-   "reason": "OK(406KB/1.5s, 直播推进)"
+   "reason": "OK(406KB/2.0s, 直播推进)"
   },
   {
    "channel": "靖天育乐台",
    "url": "http://62.210.89.250:24696/?id=08610687f6f6751d",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "靖天育乐台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=31&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "靖洋卡通台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=23&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "靖洋戏剧台",
@@ -3675,37 +3567,31 @@
    "channel": "靖洋戏剧台",
    "url": "http://62.210.89.250:24696/?id=ecd7b147502db4a5",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "靖洋戏剧台",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=24&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
-  },
-  {
-   "channel": "靖洋戏剧台",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/900861.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.8s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "龙华偶像",
    "url": "http://cdn5.163189.xyz/163189/lhox",
-   "ok": false,
-   "reason": "直播停滞(seq 4804->4804)"
+   "ok": true,
+   "reason": "OK(4608KB/0.5s, 直播推进)"
   },
   {
    "channel": "龙华偶像",
    "url": "http://cdn.qd.je/163189.php?id=lhox",
-   "ok": false,
-   "reason": "直播停滞(seq 4804->4804)"
+   "ok": true,
+   "reason": "OK(4608KB/0.4s, 直播推进)"
   },
   {
    "channel": "龙华偶像",
    "url": "http://cdn8.163189.xyz/163189/lhox",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "龙华偶像",
@@ -3716,38 +3602,38 @@
   {
    "channel": "龙华偶像",
    "url": "https://8.fast.hidns.vip/163189/lhox",
-   "ok": false,
-   "reason": "直播停滞(seq 4804->4804)"
+   "ok": true,
+   "reason": "OK(4608KB/0.5s, 直播推进)"
   },
   {
    "channel": "龙华偶像",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "龙华偶像",
    "url": "https://hrtv.118138.xyz/hr/6b6Z5Y2O5YG25YOP.m3u8",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "连接失败: TimeoutError"
   },
   {
    "channel": "龙华偶像",
    "url": "https://cdn.qd.je/163189.php?id=lhox",
-   "ok": false,
-   "reason": "直播停滞(seq 4804->4804)"
+   "ok": true,
+   "reason": "OK(4608KB/0.3s, 直播推进)"
   },
   {
    "channel": "龙华影剧",
    "url": "http://62.210.89.250:24696/?id=a7126372a893a9fc",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "龙华戏剧",
    "url": "http://cdn5.163189.xyz/163189/lhxj",
    "ok": true,
-   "reason": "OK(4608KB/0.8s, 直播推进)"
+   "reason": "OK(4608KB/0.4s, 直播推进)"
   },
   {
    "channel": "龙华戏剧",
@@ -3765,19 +3651,19 @@
    "channel": "龙华戏剧",
    "url": "https://cdn8.163189.xyz/live/lhxj/stream.m3u8",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "龙华戏剧",
    "url": "https://hrtv.118138.xyz/hr/6b6Z5Y2O5oiP5Ymn.m3u8",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "连接失败: TimeoutError"
   },
   {
    "channel": "龙华戏剧",
    "url": "https://8.fast.hidns.vip/163189/lhxj",
    "ok": true,
-   "reason": "OK(4608KB/1.1s, 直播推进)"
+   "reason": "OK(4608KB/0.3s, 直播推进)"
   },
   {
    "channel": "龙华戏剧",
@@ -3787,21 +3673,27 @@
   },
   {
    "channel": "龙华戏剧",
-   "url": "https://cdn.qd.je/163189.php?id=lhxj",
+   "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=c47a015df8a7d023&t=585526781553747976&line=2&token=xxx",
    "ok": true,
-   "reason": "OK(4608KB/0.8s, 直播推进)"
+   "reason": "OK(直连流 8192KB/3.6s)"
   },
   {
    "channel": "龙华戏剧",
-   "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=c47a015df8a7d023&t=249147651430844083&line=1&token=xxx",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/515083.ts",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
+  },
+  {
+   "channel": "龙华戏剧",
+   "url": "https://cdn.qd.je/163189.php?id=lhxj",
    "ok": true,
-   "reason": "OK(直连流 8192KB/3.9s)"
+   "reason": "OK(4608KB/0.2s, 直播推进)"
   },
   {
    "channel": "龙华洋片",
    "url": "http://cdn5.163189.xyz/163189/lhyp",
-   "ok": true,
-   "reason": "OK(4608KB/0.8s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 3782->3782)"
   },
   {
    "channel": "龙华洋片",
@@ -3819,25 +3711,19 @@
    "channel": "龙华洋片",
    "url": "https://cdn8.163189.xyz/live/lhyp/stream.m3u8",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "HTML错误页"
   },
   {
    "channel": "龙华洋片",
    "url": "https://8.fast.hidns.vip/163189/lhyp",
-   "ok": true,
-   "reason": "OK(4608KB/0.7s, 直播推进)"
-  },
-  {
-   "channel": "龙华洋片",
-   "url": "https://cdn.qd.je/163189.php?id=lhyp",
-   "ok": true,
-   "reason": "OK(4608KB/0.5s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 3782->3782)"
   },
   {
    "channel": "龙华电影",
    "url": "http://cdn.qd.je/163189.php?id=lhdy",
    "ok": true,
-   "reason": "OK(4608KB/0.7s, 直播推进)"
+   "reason": "OK(4608KB/0.4s, 直播推进)"
   },
   {
    "channel": "龙华电影",
@@ -3855,7 +3741,7 @@
    "channel": "龙华电影",
    "url": "http://cdn5.163189.xyz/163189/lhdy",
    "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "reason": "OK(4608KB/0.3s, 直播推进)"
   },
   {
    "channel": "龙华电影",
@@ -3878,38 +3764,50 @@
   {
    "channel": "龙华电影",
    "url": "https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8",
-   "ok": true,
-   "reason": "OK(4608KB/6.0s, 直播推进)"
-  },
-  {
-   "channel": "龙华电影",
-   "url": "https://cdn8.163189.xyz/live/lhdy/stream.m3u8",
    "ok": false,
    "reason": "连接失败: HTTPError"
   },
   {
    "channel": "龙华电影",
+   "url": "https://cdn8.163189.xyz/live/lhdy/stream.m3u8",
+   "ok": false,
+   "reason": "HTML错误页"
+  },
+  {
+   "channel": "龙华电影",
    "url": "https://8.fast.hidns.vip/163189/lhdy",
    "ok": true,
-   "reason": "OK(4608KB/0.7s, 直播推进)"
+   "reason": "OK(4608KB/0.2s, 直播推进)"
   },
   {
    "channel": "龙华电影",
    "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=3",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
+  },
+  {
+   "channel": "龙华电影",
+   "url": "https://cdn.qd.je/163189.php?id=lhdy",
+   "ok": false,
+   "reason": "直播停滞(seq 3783->3783)"
+  },
+  {
+   "channel": "龙华电影",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/918602.ts",
+   "ok": false,
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "龙华经典",
    "url": "http://cdn5.163189.xyz/163189/lhjd",
-   "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 3782->3782)"
   },
   {
    "channel": "龙华经典",
    "url": "https://cdn.qd.je/163189.php?id=lhjd",
-   "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 3782->3782)"
   },
   {
    "channel": "龙华经典",
@@ -3927,37 +3825,37 @@
    "channel": "龙华经典",
    "url": "https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "连接失败: TimeoutError"
   },
   {
    "channel": "龙华经典",
    "url": "https://8.fast.hidns.vip/163189/lhjd",
-   "ok": true,
-   "reason": "OK(4608KB/0.5s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 3782->3782)"
   },
   {
    "channel": "龙华经典",
-   "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=3",
+   "url": "http://ktpremium.world:2095/live/80996723/20332/1029148.ts",
    "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "龙祥时代",
    "url": "https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8",
    "ok": true,
-   "reason": "OK(4185KB/5.7s, 直播推进)"
+   "reason": "OK(4187KB/7.0s, 直播推进)"
   },
   {
    "channel": "台视",
    "url": "http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/9.3s, 直播推进)"
+   "reason": "OK(4608KB/10.4s, 直播推进)"
   },
   {
    "channel": "台视",
    "url": "https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8",
    "ok": true,
-   "reason": "OK(3842KB/5.7s, 直播推进)"
+   "reason": "OK(3973KB/7.3s, 直播推进)"
   },
   {
    "channel": "台视",
@@ -3975,31 +3873,25 @@
    "channel": "台视",
    "url": "http://62.210.89.250:24696/?id=34eb834ceab867a6",
    "ok": false,
-   "reason": "HTML错误页"
+   "reason": "连接失败: URLError"
   },
   {
    "channel": "台视",
    "url": "http://211.72.174.95:8112/0.ts",
    "ok": true,
-   "reason": "OK(直连流 2432KB/8.0s)"
-  },
-  {
-   "channel": "台视",
-   "url": "http://ktpremium.world:2095/live/80996723/20332/515021.ts",
-   "ok": true,
-   "reason": "OK(直连流 8192KB/0.8s)"
+   "reason": "OK(直连流 2560KB/8.4s)"
   },
   {
    "channel": "台视新闻台",
    "url": "http://38.64.72.148/hls/modn/list/4013/playlist.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/7.2s, 直播推进)"
+   "reason": "OK(4608KB/6.3s, 直播推进)"
   },
   {
    "channel": "台视新闻台",
    "url": "http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8",
-   "ok": false,
-   "reason": "直播停滞(seq 19148->19148)"
+   "ok": true,
+   "reason": "OK(2602KB/2.3s, 直播推进)"
   },
   {
    "channel": "美亚电影",
@@ -4065,37 +3957,31 @@
    "channel": "龙华卡通",
    "url": "https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "连接失败: TimeoutError"
   },
   {
    "channel": "龙华卡通",
    "url": "https://8.fast.hidns.vip/163189/lhkt",
-   "ok": false,
-   "reason": "直播停滞(seq 4867->4867)"
+   "ok": true,
+   "reason": "OK(4596KB/0.6s, 直播推进)"
   },
   {
    "channel": "龙华卡通",
    "url": "http://cdn5.163189.xyz/163189/lhkt",
-   "ok": false,
-   "reason": "直播停滞(seq 4867->4867)"
-  },
-  {
-   "channel": "龙华卡通",
-   "url": "http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=34&s=3",
-   "ok": false,
-   "reason": "持续拉流不足(0KB/0.0s)"
+   "ok": true,
+   "reason": "OK(4596KB/0.6s, 直播推进)"
   },
   {
    "channel": "东森美洲卫视",
    "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/3.8s, 直播推进)"
+   "reason": "OK(4608KB/5.0s, 直播推进)"
   },
   {
    "channel": "东森美洲卫视",
    "url": "http://38.64.72.148/hls/modn/list/2015/playlist.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/5.7s, 直播推进)"
+   "reason": "OK(4608KB/4.2s, 直播推进)"
   },
   {
    "channel": "杭州明珠",
@@ -4105,7 +3991,7 @@
   },
   {
    "channel": "杭州明珠",
-   "url": "http://121.199.48.54/live1/zjhztv.m3u8?id=zjhztv2&usign=B9DxNmeS96QQK0Bydk1dPQ@@Referer=https://www.hoolo.tv/@@",
+   "url": "http://121.199.48.54/live1/zjhztv.m3u8?id=zjhztv2&usign=rZ3q6CQzh_zqnL_pM80-yg@@Referer=https://www.hoolo.tv/@@",
    "ok": false,
    "reason": "持续拉流不足(0KB/0.0s)"
   },
@@ -4125,19 +4011,19 @@
    "channel": "HOY TV (1080p) [Geo-blocked]",
    "url": "http://r.jdshipin.com/sFw4S",
    "ok": false,
-   "reason": "直播停滞(seq 68075->68075)"
+   "reason": "直播停滞(seq 78387->78387)"
   },
   {
    "channel": "HOY TV (1080p) [Geo-blocked]",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=hoytv",
    "ok": false,
-   "reason": "直播停滞(seq 68075->68075)"
+   "reason": "直播停滞(seq 78387->78387)"
   },
   {
    "channel": "RTHK TV 31 (1080p) [Geo-blocked]",
    "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/6.6s, 直播推进)"
+   "reason": "OK(4608KB/6.7s, 直播推进)"
   },
   {
    "channel": "RTHK TV 32 (1080p) [Geo-blocked]",
@@ -4173,7 +4059,7 @@
    "channel": "TVBS-Asia (1080p)",
    "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/3.4s, 直播推进)"
+   "reason": "OK(4608KB/2.4s, 直播推进)"
   },
   {
    "channel": "台湾+",
@@ -4185,7 +4071,7 @@
    "channel": "华丽翡翠台",
    "url": "http://r.jdshipin.com/thuYX",
    "ok": true,
-   "reason": "OK(4608KB/0.5s, 直播推进)"
+   "reason": "OK(4608KB/0.2s, 直播推进)"
   },
   {
    "channel": "华丽翡翠台",
@@ -4196,8 +4082,8 @@
   {
    "channel": "华丽翡翠台",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=huali2",
-   "ok": true,
-   "reason": "OK(4608KB/0.9s, 直播推进)"
+   "ok": false,
+   "reason": "直播停滞(seq 2522->2522)"
   },
   {
    "channel": "翡翠台 backup",
@@ -4239,13 +4125,13 @@
    "channel": "澳门卫视",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=as",
    "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "reason": "OK(4608KB/0.3s, 直播推进)"
   },
   {
    "channel": "澳视澳门",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=asam",
    "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "reason": "OK(4608KB/0.3s, 直播推进)"
   },
   {
    "channel": "澳视澳门",
@@ -4269,7 +4155,7 @@
    "channel": "TVB无线新闻",
    "url": "http://cdn9.163189.xyz/smt1.1.php?id=inews_twn",
    "ok": false,
-   "reason": "连接失败: HTTPError"
+   "reason": "连接失败: TimeoutError"
   },
   {
    "channel": "TVB无线新闻",
@@ -4292,14 +4178,14 @@
   {
    "channel": "TVB娱乐新闻",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw",
-   "ok": false,
-   "reason": "直播停滞(seq 630874->630874)"
+   "ok": true,
+   "reason": "OK(4608KB/0.5s, 直播推进)"
   },
   {
    "channel": "TVB翡翠台 1080P",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3",
    "ok": false,
-   "reason": "直播停滞(seq 98->98)"
+   "reason": "直播停滞(seq 966->966)"
   },
   {
    "channel": "TVB明珠台",
@@ -4341,7 +4227,7 @@
    "channel": "耀才财经",
    "url": "https://v3.mediacast.hk/webcast/bshdlive-pc/chunklist_w99771165.m3u8",
    "ok": true,
-   "reason": "OK(2581KB/9.5s, 直播推进)"
+   "reason": "OK(2581KB/10.2s, 直播推进)"
   },
   {
    "channel": "寰宇新闻",
@@ -4365,7 +4251,7 @@
    "channel": "美亚C+",
    "url": "http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8",
    "ok": true,
-   "reason": "OK(4608KB/4.9s, 直播推进)"
+   "reason": "OK(4608KB/5.0s, 直播推进)"
   },
   {
    "channel": "纬来精采",
@@ -4407,7 +4293,7 @@
    "channel": "人间卫视",
    "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u",
    "ok": true,
-   "reason": "OK(4205KB/15.9s, 直播推进)"
+   "reason": "OK(4236KB/14.4s, 直播推进)"
   },
   {
    "channel": "CAT电影",
@@ -4425,13 +4311,13 @@
    "channel": "港台电视31",
    "url": "https://cdn5.163189.xyz/live/rthk31/stream.m3u8",
    "ok": false,
-   "reason": "直播停滞(seq 166126->166126)"
+   "reason": "直播停滞(seq 174372->174372)"
   },
   {
    "channel": "港台电视32",
    "url": "https://cdn5.163189.xyz/live/rthk32/stream.m3u8",
    "ok": false,
-   "reason": "直播停滞(seq 166157->166157)"
+   "reason": "直播停滞(seq 174406->174406)"
   },
   {
    "channel": "HOY78",
@@ -4443,13 +4329,13 @@
    "channel": "ASTRO AOD",
    "url": "http://cdn9.163189.xyz/smt1.1.php?id=Aodhd",
    "ok": false,
-   "reason": "连接失败: TimeoutError"
+   "reason": "连接失败: HTTPError"
   },
   {
    "channel": "ASTRO AOD",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=aod",
    "ok": false,
-   "reason": "直播停滞(seq 28204->28204)"
+   "reason": "直播停滞(seq 2522->2522)"
   },
   {
    "channel": "ELEVEN体育1",
@@ -4473,25 +4359,25 @@
    "channel": "翡翠台北美版",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1",
    "ok": false,
-   "reason": "直播停滞(seq 2327840->2327840)"
+   "reason": "直播停滞(seq 2336089->2336089)"
   },
   {
    "channel": "RTHK31",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31",
    "ok": false,
-   "reason": "直播停滞(seq 166126->166126)"
+   "reason": "直播停滞(seq 174372->174372)"
   },
   {
    "channel": "RTHK32",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32",
    "ok": false,
-   "reason": "直播停滞(seq 166157->166157)"
+   "reason": "直播停滞(seq 174406->174406)"
   },
   {
    "channel": "澳视卫星",
    "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=as",
    "ok": true,
-   "reason": "OK(4608KB/0.6s, 直播推进)"
+   "reason": "OK(4608KB/0.3s, 直播推进)"
   },
   {
    "channel": "澳视卫星",
@@ -4557,7 +4443,7 @@
    "channel": "亚洲武侠",
    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=yzwx",
    "ok": false,
-   "reason": "直播停滞(seq 632671->632671)"
+   "reason": "直播停滞(seq 639538->639538)"
   },
   {
    "channel": "TVB生活台",
@@ -4593,163 +4479,163 @@
    "channel": "楚汉骄雄",
    "url": "https://live.metshop.top/huya/29465854",
    "ok": true,
-   "reason": "OK(直连流 7808KB/8.1s)"
+   "reason": "OK(直连流 5952KB/8.2s)"
   },
   {
    "channel": "寻秦记",
    "url": "https://live.metshop.top/huya/30080146",
    "ok": true,
-   "reason": "OK(直连流 3008KB/8.0s)"
+   "reason": "OK(直连流 2752KB/8.2s)"
   },
   {
    "channel": "封神榜",
    "url": "https://live.metshop.top/huya/29465849",
    "ok": true,
-   "reason": "OK(直连流 8192KB/8.1s)"
+   "reason": "OK(直连流 6336KB/8.1s)"
   },
   {
    "channel": "西游记2",
    "url": "https://live.metshop.top/huya/29465859",
    "ok": true,
-   "reason": "OK(直连流 2048KB/8.1s)"
+   "reason": "OK(直连流 2816KB/8.5s)"
   },
   {
    "channel": "鹿鼎记",
    "url": "https://live.metshop.top/huya/23650774",
    "ok": true,
-   "reason": "OK(直连流 4096KB/8.3s)"
+   "reason": "OK(直连流 3904KB/8.1s)"
   },
   {
    "channel": "大唐双龙传",
    "url": "https://live.metshop.top/huya/29465850",
    "ok": true,
-   "reason": "OK(直连流 5312KB/8.3s)"
+   "reason": "OK(直连流 3072KB/8.2s)"
   },
   {
    "channel": "神雕侠侣",
    "url": "http://live.metshop.top/yy/1351762426",
    "ok": true,
-   "reason": "OK(直连流 1728KB/8.4s)"
+   "reason": "OK(直连流 1088KB/8.6s)"
   },
   {
    "channel": "天龙八部",
    "url": "https://live.metshop.top/yy/1351814644",
    "ok": true,
-   "reason": "OK(直连流 2368KB/8.1s)"
+   "reason": "OK(直连流 1600KB/8.0s)"
   },
   {
    "channel": "射雕英雄传",
    "url": "https://live.metshop.top/huya/23824164",
    "ok": true,
-   "reason": "OK(直连流 5248KB/8.2s)"
+   "reason": "OK(直连流 5632KB/8.0s)"
   },
   {
    "channel": "倚天屠龙记",
    "url": "https://live.metshop.top/huya/23734246",
    "ok": true,
-   "reason": "OK(直连流 2112KB/8.1s)"
+   "reason": "OK(直连流 2176KB/8.2s)"
   },
   {
    "channel": "笑傲江湖",
    "url": "https://live.metshop.top/huya/23865142",
    "ok": true,
-   "reason": "OK(直连流 2240KB/8.2s)"
+   "reason": "OK(直连流 4416KB/8.1s)"
   },
   {
    "channel": "活佛济公3",
    "url": "https://live.metshop.top/huya/23903123",
    "ok": true,
-   "reason": "OK(1299KB/0.1s, 直播推进)"
+   "reason": "OK(1299KB/0.3s, 直播推进)"
   },
   {
    "channel": "无心法师",
    "url": "https://live.metshop.top/huya/30080233",
    "ok": true,
-   "reason": "OK(直连流 2240KB/8.1s)"
+   "reason": "OK(直连流 2432KB/8.4s)"
   },
   {
    "channel": "谈判专家",
    "url": "https://live.metshop.top/yy/1382735560",
    "ok": true,
-   "reason": "OK(直连流 3392KB/8.1s)"
+   "reason": "OK(直连流 2560KB/8.0s)"
   },
   {
    "channel": "刑事侦缉档案",
    "url": "https://live.metshop.top/huya/29465856",
    "ok": true,
-   "reason": "OK(直连流 3776KB/8.2s)"
+   "reason": "OK(直连流 3584KB/8.1s)"
   },
   {
    "channel": "法政先锋",
    "url": "https://live.metshop.top/huya/23863804",
    "ok": true,
-   "reason": "OK(直连流 1600KB/8.0s)"
+   "reason": "OK(直连流 1856KB/8.1s)"
   },
   {
    "channel": "洗冤录",
    "url": "https://live.metshop.top/huya/29465851",
    "ok": true,
-   "reason": "OK(直连流 5504KB/8.1s)"
+   "reason": "OK(直连流 3200KB/8.0s)"
   },
   {
    "channel": "陀枪师姐",
    "url": "https://live.metshop.top/huya/29465857",
    "ok": true,
-   "reason": "OK(直连流 4608KB/8.0s)"
+   "reason": "OK(直连流 3200KB/8.1s)"
   },
   {
    "channel": "使徒行者",
    "url": "https://live.metshop.top/huya/23734256",
    "ok": true,
-   "reason": "OK(1299KB/0.1s, 直播推进)"
+   "reason": "OK(1299KB/0.2s, 直播推进)"
   },
   {
    "channel": "鉴证实录",
    "url": "https://live.metshop.top/huya/23903183",
    "ok": true,
-   "reason": "OK(直连流 1408KB/8.1s)"
+   "reason": "OK(直连流 1600KB/8.1s)"
   },
   {
    "channel": "金枝欲孽",
    "url": "https://live.metshop.top/huya/29465847",
    "ok": true,
-   "reason": "OK(直连流 4032KB/8.1s)"
+   "reason": "OK(直连流 4544KB/8.1s)"
   },
   {
    "channel": "扫黄先锋",
    "url": "https://live.metshop.top/huya/29465855",
    "ok": true,
-   "reason": "OK(直连流 2368KB/8.3s)"
+   "reason": "OK(直连流 2688KB/8.1s)"
   },
   {
    "channel": "创世纪",
    "url": "https://live.metshop.top/huya/29465852",
    "ok": true,
-   "reason": "OK(直连流 4672KB/8.0s)"
+   "reason": "OK(直连流 4544KB/8.1s)"
   },
   {
    "channel": "妙手仁心",
    "url": "https://live.metshop.top/huya/29465853",
    "ok": true,
-   "reason": "OK(直连流 3328KB/8.0s)"
+   "reason": "OK(直连流 2880KB/8.2s)"
   },
   {
    "channel": "大时代",
    "url": "https://live.metshop.top/huya/23865161",
    "ok": true,
-   "reason": "OK(直连流 1856KB/8.6s)"
+   "reason": "OK(直连流 2048KB/8.1s)"
   },
   {
    "channel": "野蛮亲家",
    "url": "https://live.metshop.top/huya/23863796",
    "ok": true,
-   "reason": "OK(直连流 6720KB/8.1s)"
+   "reason": "OK(直连流 6528KB/8.0s)"
   },
   {
    "channel": "笑看风云",
    "url": "https://live.metshop.top/huya/29465858",
    "ok": true,
-   "reason": "OK(直连流 5952KB/8.1s)"
+   "reason": "OK(直连流 5248KB/8.2s)"
   },
   {
    "channel": "Fox LiveNow",
